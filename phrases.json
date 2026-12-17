@@ -1,0 +1,3744 @@
+{
+ "phrases": [
+  {
+   "id": "nora-01f9su5",
+   "voix": "nora",
+   "texte": "Merci ! La prochaine fois, je saurai quoi faire toute seule."
+  },
+  {
+   "id": "nora-0710hx3",
+   "voix": "nora",
+   "texte": "J’ai rappelé sa « ligne directe »… et c’est encore lui qui répond !"
+  },
+  {
+   "id": "nora-09kb7np",
+   "voix": "nora",
+   "texte": "Signalé, puis supprimé. Il ne trompera personne d’autre !"
+  },
+  {
+   "id": "nora-0b2t2oj",
+   "voix": "nora",
+   "texte": "Il connaît mon adresse et la fin de ma carte… mais au fond, ça ne prouve rien !"
+  },
+  {
+   "id": "nora-0cx3xgt",
+   "voix": "nora",
+   "texte": "1,99 €… et puis 249 €, 389 €, 612 € ! Ce n’était pas du tout 1,99 € !"
+  },
+  {
+   "id": "nora-0ewa0s0",
+   "voix": "nora",
+   "texte": "On m’a dit plein de choses au téléphone. Vous m’aidez à y voir clair ?"
+  },
+  {
+   "id": "nora-0lek2i8",
+   "voix": "nora",
+   "texte": "Il rappelle encore ! À vous de jouer."
+  },
+  {
+   "id": "nora-0lutpru",
+   "voix": "nora",
+   "texte": "Bien joué !"
+  },
+  {
+   "id": "nora-0mpuvcq",
+   "voix": "nora",
+   "texte": "J’ai reçu d’autres SMS. Vous m’aidez à les trier ?"
+  },
+  {
+   "id": "nora-0qyksp8",
+   "voix": "nora",
+   "texte": "Mon micro-ondes arrive jeudi, et il n’y a rien à payer. Ce SMS, c’était du bluff !"
+  },
+  {
+   "id": "nora-0yatv2f",
+   "voix": "nora",
+   "texte": "Bon. Et ce SMS, j’en fais quoi maintenant ?"
+  },
+  {
+   "id": "nora-0zwp7e8",
+   "voix": "nora",
+   "texte": "J’attends un colis. Et là, on me demande 1,99 € pour le livrer… Pourquoi ?"
+  },
+  {
+   "id": "nora-17lkkch",
+   "voix": "nora",
+   "texte": "Bon… Vous avez une autre idée ?"
+  },
+  {
+   "id": "nora-18l66l5",
+   "voix": "nora",
+   "texte": "À vous : je vous regarde faire, pour la prochaine fois."
+  },
+  {
+   "id": "nora-19tww1x",
+   "voix": "nora",
+   "texte": "Colette a cliqué… et elle a payé. Oh non !"
+  },
+  {
+   "id": "nora-1fby6hp",
+   "voix": "nora",
+   "texte": "Il me rappelle ! Il dit que c’est très urgent, qu’il faut faire vite…"
+  },
+  {
+   "id": "nora-1iiqhe2",
+   "voix": "nora",
+   "texte": "J’ai répondu STOP… et j’en reçois trois fois plus !"
+  },
+  {
+   "id": "nora-1ip9nyf",
+   "voix": "nora",
+   "texte": "Un conseiller de ma banque dit que quelqu’un vide mon compte. Il veut le code que je vais recevoir par SMS…"
+  },
+  {
+   "id": "nora-1jkwg6b",
+   "voix": "nora",
+   "texte": "Bloqué ! Il peut toujours appeler : je ne l’entendrai plus."
+  },
+  {
+   "id": "nora-1mwnlyf",
+   "voix": "nora",
+   "texte": "Le SMS disait « pour valider un virement de 1 850 € »… et le virement est parti !"
+  },
+  {
+   "id": "nora-1qg7dc9",
+   "voix": "nora",
+   "texte": "Juste pour voir… et il me demande déjà ma date de naissance et ma carte bancaire !"
+  },
+  {
+   "id": "nora-1xjje2a",
+   "voix": "nora",
+   "texte": "Plus il me presse, moins j’arrive à réfléchir !"
+  },
+  {
+   "id": "nora-1yfvhns",
+   "voix": "nora",
+   "texte": "Ma vraie banque n’a rien vu de bizarre. J’ai bien fait de raccrocher !"
+  },
+  {
+   "id": "nora-1yt9arn",
+   "voix": "nora",
+   "texte": "Merci ! Maintenant, je sais : un code, ça ne se donne jamais."
+  },
+  {
+   "id": "numis-001i2z7",
+   "voix": "numis",
+   "texte": "Lucas aimerait la photo du gâteau. Envoyez-la-lui."
+  },
+  {
+   "id": "numis-001kzky",
+   "voix": "numis",
+   "texte": "L’ordinateur n’est pas connecté. Cliquez en bas à droite sur, puis sur la flèche › du Wi-Fi: connectez-vous à"
+  },
+  {
+   "id": "numis-00970zo",
+   "voix": "numis",
+   "texte": "sujet"
+  },
+  {
+   "id": "numis-009oy7a",
+   "voix": "numis",
+   "texte": "Rétablissez la connexion, puis rechargez la page"
+  },
+  {
+   "id": "numis-00d1otk",
+   "voix": "numis",
+   "texte": "La photo de Robert est dans la Corbeille. Récupérez-la pour qu’elle revienne sur le bureau."
+  },
+  {
+   "id": "numis-00infpd",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement: Le rendez-vous est prévu vendredi."
+  },
+  {
+   "id": "numis-00isryp",
+   "voix": "numis",
+   "texte": "en haut, dit la vérité: regardez le nom du site, en gras. Est-ce le vrai?"
+  },
+  {
+   "id": "numis-00vfbl6",
+   "voix": "numis",
+   "texte": "Faites le tri. D’abord, supprimez la publicité"
+  },
+  {
+   "id": "numis-00vhxp0",
+   "voix": "numis",
+   "texte": "paragraphe"
+  },
+  {
+   "id": "numis-0111057",
+   "voix": "numis",
+   "texte": "Il y a une lettre en trop à la fin. Utilisez Retour arrière pour obtenir bonjour"
+  },
+  {
+   "id": "numis-018c3lt",
+   "voix": "numis",
+   "texte": "Faites le caractère affiché."
+  },
+  {
+   "id": "numis-01avfh8",
+   "voix": "numis",
+   "texte": "Vous avez réussi. Restez une seconde sur chacun des"
+  },
+  {
+   "id": "numis-01b8ksf",
+   "voix": "numis",
+   "texte": "Facture.pdf"
+  },
+  {
+   "id": "numis-01d7jid",
+   "voix": "numis",
+   "texte": "Robert signe son message. Écrivez"
+  },
+  {
+   "id": "numis-01qfh56",
+   "voix": "numis",
+   "texte": "Windows"
+  },
+  {
+   "id": "numis-01rsh81",
+   "voix": "numis",
+   "texte": "Amenez la fenêtre dans le cadre en pointillé."
+  },
+  {
+   "id": "numis-0242rnw",
+   "voix": "numis",
+   "texte": "ö"
+  },
+  {
+   "id": "numis-025hw5a",
+   "voix": "numis",
+   "texte": "Envoyez le fichier dans le dossier Documents."
+  },
+  {
+   "id": "numis-028p4hr",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. J'écris sans me presser!"
+  },
+  {
+   "id": "numis-02cz3z2",
+   "voix": "numis",
+   "texte": "Une photo est jointe, en bas du message. Cliquez dessus pour la voir."
+  },
+  {
+   "id": "numis-02id875",
+   "voix": "numis",
+   "texte": "L’image est trop sombre: réglez la"
+  },
+  {
+   "id": "numis-02o1z1u",
+   "voix": "numis",
+   "texte": "ô"
+  },
+  {
+   "id": "numis-031o1zg",
+   "voix": "numis",
+   "texte": "rond"
+  },
+  {
+   "id": "numis-038hci0",
+   "voix": "numis",
+   "texte": "Mireille cherchait une recette quand ce message est apparu. Que faites-vous?"
+  },
+  {
+   "id": "numis-03bgdaa",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement:"
+  },
+  {
+   "id": "numis-03i0s4r",
+   "voix": "numis",
+   "texte": "û"
+  },
+  {
+   "id": "numis-03knzk9",
+   "voix": "numis",
+   "texte": "Choisissez votre commune"
+  },
+  {
+   "id": "numis-03nx6k3",
+   "voix": "numis",
+   "texte": "Il y a plusieurs lettres en trop à la fin. Utilisez Retour arrière pour obtenir"
+  },
+  {
+   "id": "numis-03orl3j",
+   "voix": "numis",
+   "texte": "Chanson.mp3"
+  },
+  {
+   "id": "numis-03psgqt",
+   "voix": "numis",
+   "texte": "Lucas vous a écrit. Ouvrez son mail"
+  },
+  {
+   "id": "numis-03ri038",
+   "voix": "numis",
+   "texte": "Posez la flèche sur le bouton bleu"
+  },
+  {
+   "id": "numis-03vdwd6",
+   "voix": "numis",
+   "texte": "en bas à droite du cadre (pas celle de votre ordinateur), sans cliquer. Lisez l’info-bulle, puis écrivez son pourcentage dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-03veq57",
+   "voix": "numis",
+   "texte": "Ouvrez l’application"
+  },
+  {
+   "id": "numis-041zzip",
+   "voix": "numis",
+   "texte": "ù"
+  },
+  {
+   "id": "numis-049y2eg",
+   "voix": "numis",
+   "texte": "en haut à gauche."
+  },
+  {
+   "id": "numis-04aajpn",
+   "voix": "numis",
+   "texte": "La dernière lettre est incorrecte. Effacez-la avec Retour arrière, puis écrivez la bonne pour obtenir je suis"
+  },
+  {
+   "id": "numis-04atsd6",
+   "voix": "numis",
+   "texte": "Le trombone 📎 annonce une pièce jointe. Ouvrez le mail du Club de marche."
+  },
+  {
+   "id": "numis-04bsxor",
+   "voix": "numis",
+   "texte": "Ouvrez le Bloc-notes."
+  },
+  {
+   "id": "numis-04c56k1",
+   "voix": "numis",
+   "texte": "Suivez la consigne dans les languettes du haut."
+  },
+  {
+   "id": "numis-04embbw",
+   "voix": "numis",
+   "texte": "sur votre gauche, dans le formulaire, case par case, puis cliquez sur"
+  },
+  {
+   "id": "numis-04hpf5i",
+   "voix": "numis",
+   "texte": "Dans Paramètres, ouvrez"
+  },
+  {
+   "id": "numis-04jsyxt",
+   "voix": "numis",
+   "texte": "Réalisez plusieurs actions avec la souris sans mode assistance."
+  },
+  {
+   "id": "numis-04lcimk",
+   "voix": "numis",
+   "texte": "Quand le menu s’ouvre, cliquez sur"
+  },
+  {
+   "id": "numis-04myww7",
+   "voix": "numis",
+   "texte": "je peux ecrire et effacer"
+  },
+  {
+   "id": "numis-04pyetx",
+   "voix": "numis",
+   "texte": "Sélectionnez d’un clic le fichier"
+  },
+  {
+   "id": "numis-04toxzr",
+   "voix": "numis",
+   "texte": "pé"
+  },
+  {
+   "id": "numis-04v2sll",
+   "voix": "numis",
+   "texte": "Sylvie vous a écrit. Lisez son mail."
+  },
+  {
+   "id": "numis-04v6i3p",
+   "voix": "numis",
+   "texte": "Recherchez Copenhague."
+  },
+  {
+   "id": "numis-04vvh2y",
+   "voix": "numis",
+   "texte": "sans appuyer."
+  },
+  {
+   "id": "numis-04vyslm",
+   "voix": "numis",
+   "texte": "ü"
+  },
+  {
+   "id": "numis-051mx12",
+   "voix": "numis",
+   "texte": "Cliquez sur Choisissez votre commune, puis avec la molette, trouvez Montreuil et cliquez dessus."
+  },
+  {
+   "id": "numis-059kglj",
+   "voix": "numis",
+   "texte": "Vous voulez inviter Lucas, votre petit-fils. Cliquez sur Nouveau message, en haut à gauche."
+  },
+  {
+   "id": "numis-05fxzzk",
+   "voix": "numis",
+   "texte": "â"
+  },
+  {
+   "id": "numis-05i23sp",
+   "voix": "numis",
+   "texte": "zède"
+  },
+  {
+   "id": "numis-05nbwjo",
+   "voix": "numis",
+   "texte": "Robert veut lire le journal, mais Firefox affiche une erreur. Rétablissez la connexion, puis rechargez la page"
+  },
+  {
+   "id": "numis-05z5ufs",
+   "voix": "numis",
+   "texte": "La page de recette s’affiche en trop gros: ramenez le"
+  },
+  {
+   "id": "numis-05zx7di",
+   "voix": "numis",
+   "texte": "à"
+  },
+  {
+   "id": "numis-060ness",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec deux doigts qui glissent sur le pavé, trouvez"
+  },
+  {
+   "id": "numis-063602u",
+   "voix": "numis",
+   "texte": "crochet ouvrant"
+  },
+  {
+   "id": "numis-0640i1f",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec deux doigts qui glissent sur le pavé, trouvez Villepinte et cliquez dessus."
+  },
+  {
+   "id": "numis-06dis1t",
+   "voix": "numis",
+   "texte": "Repérez la pastille de notification et installez la mise à jour proposée."
+  },
+  {
+   "id": "numis-06jg66i",
+   "voix": "numis",
+   "texte": "C’est bien Internet qui est coupé. Connectez-vous au réseau de Robert,"
+  },
+  {
+   "id": "numis-06jwerg",
+   "voix": "numis",
+   "texte": "æ"
+  },
+  {
+   "id": "numis-06tw0gf",
+   "voix": "numis",
+   "texte": "ç"
+  },
+  {
+   "id": "numis-06uj9g1",
+   "voix": "numis",
+   "texte": "point"
+  },
+  {
+   "id": "numis-06z6wb1",
+   "voix": "numis",
+   "texte": "Le trombone 📎 annonce une pièce jointe. Ouvrez le mail du"
+  },
+  {
+   "id": "numis-073mzo7",
+   "voix": "numis",
+   "texte": "Il y a une lettre en trop à la fin. Utilisez Retour arrière pour obtenir je sais effacer"
+  },
+  {
+   "id": "numis-073vm5e",
+   "voix": "numis",
+   "texte": "ä"
+  },
+  {
+   "id": "numis-07awx4j",
+   "voix": "numis",
+   "texte": "Le 33700 demande le numéro de l’expéditeur."
+  },
+  {
+   "id": "numis-07eu9mk",
+   "voix": "numis",
+   "texte": "dans la phrase de gauche, puis collez-le dans la zone de droite."
+  },
+  {
+   "id": "numis-07hm6lk",
+   "voix": "numis",
+   "texte": "Huit situations à la suite. Saurez-vous déjouer tous les pièges?"
+  },
+  {
+   "id": "numis-07nutjc",
+   "voix": "numis",
+   "texte": "ê"
+  },
+  {
+   "id": "numis-07uv21f",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement: La photo est dans le dossier Vacances."
+  },
+  {
+   "id": "numis-07vs31z",
+   "voix": "numis",
+   "texte": "puis écrivez"
+  },
+  {
+   "id": "numis-07xuf8b",
+   "voix": "numis",
+   "texte": "ë"
+  },
+  {
+   "id": "numis-082znar",
+   "voix": "numis",
+   "texte": "batterie de l’exercice"
+  },
+  {
+   "id": "numis-083dwc7",
+   "voix": "numis",
+   "texte": "Sur votre clavier, appuyez sur la touche a."
+  },
+  {
+   "id": "numis-084ikzb",
+   "voix": "numis",
+   "texte": "Le message est prêt. Cliquez sur « Terminer »."
+  },
+  {
+   "id": "numis-0853y4r",
+   "voix": "numis",
+   "texte": "Recopiez les informations de la fiche, sur votre gauche, dans le formulaire, case par case, puis cliquez sur Vérifier mes réponses."
+  },
+  {
+   "id": "numis-087u0xa",
+   "voix": "numis",
+   "texte": "è"
+  },
+  {
+   "id": "numis-088ft23",
+   "voix": "numis",
+   "texte": "Le son est trop faible: réglez le"
+  },
+  {
+   "id": "numis-08d2cb8",
+   "voix": "numis",
+   "texte": "Copenhague"
+  },
+  {
+   "id": "numis-08fu4g0",
+   "voix": "numis",
+   "texte": "Survolez le fichier Musique.mp3, sans cliquer. Lisez l’info-bulle, puis écrivez son poids en Mo dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-08gkaj5",
+   "voix": "numis",
+   "texte": "emme"
+  },
+  {
+   "id": "numis-08htmm9",
+   "voix": "numis",
+   "texte": "é"
+  },
+  {
+   "id": "numis-08hvija",
+   "voix": "numis",
+   "texte": "supérieur"
+  },
+  {
+   "id": "numis-08o5ye1",
+   "voix": "numis",
+   "texte": "Voici un bureau d’ordinateur. Posez la flèche sur le dossier"
+  },
+  {
+   "id": "numis-08ohj4w",
+   "voix": "numis",
+   "texte": "Entraînez-vous à écrire, séparer les mots et corriger les erreurs en 16 situations progressives."
+  },
+  {
+   "id": "numis-08ps158",
+   "voix": "numis",
+   "texte": "Déplacez la flèche de la souris jusqu'à la cible. Quand elle est dessus, ne cliquez pas et gardez-la immobile jusqu'à ce qu'elle soit validée."
+  },
+  {
+   "id": "numis-08qoz9w",
+   "voix": "numis",
+   "texte": "en minuscules."
+  },
+  {
+   "id": "numis-08rmkyp",
+   "voix": "numis",
+   "texte": "C’est la bonne solution. Cliquez sur « Continuer »."
+  },
+  {
+   "id": "numis-08rt8b8",
+   "voix": "numis",
+   "texte": "î"
+  },
+  {
+   "id": "numis-08xo7s8",
+   "voix": "numis",
+   "texte": "Repas de dimanche"
+  },
+  {
+   "id": "numis-091su07",
+   "voix": "numis",
+   "texte": "ï"
+  },
+  {
+   "id": "numis-09blml5",
+   "voix": "numis",
+   "texte": "merci beaucoup"
+  },
+  {
+   "id": "numis-09ds67f",
+   "voix": "numis",
+   "texte": "La photo de Robert est dans la Corbeille."
+  },
+  {
+   "id": "numis-09efp3l",
+   "voix": "numis",
+   "texte": "En bas à droite, cliquez sur l’icône Windows Update qui porte une pastille rouge."
+  },
+  {
+   "id": "numis-09gxl2q",
+   "voix": "numis",
+   "texte": "Cliquez sur « Essayer une autre réponse »"
+  },
+  {
+   "id": "numis-09i0rr6",
+   "voix": "numis",
+   "texte": "Ouvrez le dossier Téléchargements et retrouvez l’image copenhague.jpg."
+  },
+  {
+   "id": "numis-09m3ex3",
+   "voix": "numis",
+   "texte": "Tapez le caractère affiché: deux-points"
+  },
+  {
+   "id": "numis-09x26l4",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Rendez-vous le 25/12/2026."
+  },
+  {
+   "id": "numis-0a3b1t0",
+   "voix": "numis",
+   "texte": "Nora a reçu d’autres SMS. Pour chacun, dites si c’est un piège."
+  },
+  {
+   "id": "numis-0a96xgm",
+   "voix": "numis",
+   "texte": "Le club de marche a envoyé son programme en pièce jointe. Ouvrez-le."
+  },
+  {
+   "id": "numis-0aejpp6",
+   "voix": "numis",
+   "texte": "Firefox"
+  },
+  {
+   "id": "numis-0agp635",
+   "voix": "numis",
+   "texte": "Lequel de ces mots de passe est"
+  },
+  {
+   "id": "numis-0ahcn1m",
+   "voix": "numis",
+   "texte": "Michel Polnareff"
+  },
+  {
+   "id": "numis-0anbtyc",
+   "voix": "numis",
+   "texte": "Le 33700 demande le numéro de l’expéditeur. Écrivez 06 39 98 41 27, puis envoyez."
+  },
+  {
+   "id": "numis-0at9uv7",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Mme Dupont, 8 rue de la Mairie."
+  },
+  {
+   "id": "numis-0ax64kq",
+   "voix": "numis",
+   "texte": "Remettez-le en français"
+  },
+  {
+   "id": "numis-0azg1r9",
+   "voix": "numis",
+   "texte": "Cliquez sur le résultat du site officiel."
+  },
+  {
+   "id": "numis-0b2crxm",
+   "voix": "numis",
+   "texte": "Photo vacances.jpg"
+  },
+  {
+   "id": "numis-0b7bodc",
+   "voix": "numis",
+   "texte": "Ouvrez Mozilla Firefox, recherchez Copenhague, puis ouvrez le bon résultat dans la liste."
+  },
+  {
+   "id": "numis-0bdj2vi",
+   "voix": "numis",
+   "texte": "Il y a une lettre en trop à la fin. Utilisez Retour arrière pour obtenir le chat dort"
+  },
+  {
+   "id": "numis-0bdxp0r",
+   "voix": "numis",
+   "texte": "Remplissez le formulaire avec Ludovic Rubon, né le 14/03/1958 à Agen, dans le Lot-et-Garonne, téléphone 06 42 18 73 55, e-mail ludovic.rubon@example.fr, puis choisissez Oui pour l’adresse e-mail."
+  },
+  {
+   "id": "numis-0blypff",
+   "voix": "numis",
+   "texte": "dé"
+  },
+  {
+   "id": "numis-0bs5dt5",
+   "voix": "numis",
+   "texte": "Cours d’aquagym"
+  },
+  {
+   "id": "numis-0bw04nm",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur le fichier demandé. Dans le menu qui apparaît, choisissez ensuite l'action demandée avec un clic gauche."
+  },
+  {
+   "id": "numis-0bwgwsu",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement: Merci pour votre réponse rapide."
+  },
+  {
+   "id": "numis-0byxtly",
+   "voix": "numis",
+   "texte": "trois autres ronds"
+  },
+  {
+   "id": "numis-0c3ydjv",
+   "voix": "numis",
+   "texte": "Ce matin, la photo Photo mariage.jpg a été supprimée par erreur. Récupérez-la pour qu’elle revienne sur le bureau."
+  },
+  {
+   "id": "numis-0c6s755",
+   "voix": "numis",
+   "texte": "point d’interrogation"
+  },
+  {
+   "id": "numis-0casza5",
+   "voix": "numis",
+   "texte": "Sylvie vous invite dimanche. Répondez-lui."
+  },
+  {
+   "id": "numis-0cn3tx2",
+   "voix": "numis",
+   "texte": "Nouveau"
+  },
+  {
+   "id": "numis-0cobsj2",
+   "voix": "numis",
+   "texte": "Retour arrière"
+  },
+  {
+   "id": "numis-0d08jnz",
+   "voix": "numis",
+   "texte": "volume"
+  },
+  {
+   "id": "numis-0d0zq3l",
+   "voix": "numis",
+   "texte": "ouvrez-la et cliquez sur Supprimer (ou posez la flèche sur sa ligne et cliquez sur la poubelle)."
+  },
+  {
+   "id": "numis-0dby8y8",
+   "voix": "numis",
+   "texte": "5"
+  },
+  {
+   "id": "numis-0dcl4ib",
+   "voix": "numis",
+   "texte": "Cliquez sur l’icône réseau (un globe) tout en bas à droite de l’écran, à côté de l’heure."
+  },
+  {
+   "id": "numis-0ddzfcg",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec la molette, trouvez Villepinte et cliquez dessus."
+  },
+  {
+   "id": "numis-0dlxun7",
+   "voix": "numis",
+   "texte": "4"
+  },
+  {
+   "id": "numis-0dn4oh7",
+   "voix": "numis",
+   "texte": "Complétez le formulaire en ligne avec les informations données dans la consigne puis envoyez-le."
+  },
+  {
+   "id": "numis-0dolqlv",
+   "voix": "numis",
+   "texte": "Que faites-vous?"
+  },
+  {
+   "id": "numis-0dr8idd",
+   "voix": "numis",
+   "texte": "Facture avril.pdf"
+  },
+  {
+   "id": "numis-0drna2q",
+   "voix": "numis",
+   "texte": "Le message de Robert sort tout en majuscules. Choisissez le bon conseil, réparez son clavier, puis mettez une seule majuscule là où il faut."
+  },
+  {
+   "id": "numis-0dudoqb",
+   "voix": "numis",
+   "texte": "Ce SMS est un piège. Signalez-le au 33700, puis supprimez-le."
+  },
+  {
+   "id": "numis-0dvmh5z",
+   "voix": "numis",
+   "texte": "Entrée"
+  },
+  {
+   "id": "numis-0dvxgc6",
+   "voix": "numis",
+   "texte": "7"
+  },
+  {
+   "id": "numis-0e1nblh",
+   "voix": "numis",
+   "texte": "Vous voulez faire votre carte grise. Cliquez sur le résultat du site officiel."
+  },
+  {
+   "id": "numis-0e1s2u6",
+   "voix": "numis",
+   "texte": "Appel refusé."
+  },
+  {
+   "id": "numis-0e5x215",
+   "voix": "numis",
+   "texte": "6"
+  },
+  {
+   "id": "numis-0e7lnqf",
+   "voix": "numis",
+   "texte": "Recopiez les informations de la"
+  },
+  {
+   "id": "numis-0e9uz4j",
+   "voix": "numis",
+   "texte": "petit deux"
+  },
+  {
+   "id": "numis-0ebrdo3",
+   "voix": "numis",
+   "texte": "Tapez le caractère affiché: point d’interrogation"
+  },
+  {
+   "id": "numis-0efwnq4",
+   "voix": "numis",
+   "texte": "1"
+  },
+  {
+   "id": "numis-0eoejo0",
+   "voix": "numis",
+   "texte": "Refusez-les"
+  },
+  {
+   "id": "numis-0epw9f3",
+   "voix": "numis",
+   "texte": "0"
+  },
+  {
+   "id": "numis-0evkhkm",
+   "voix": "numis",
+   "texte": "À"
+  },
+  {
+   "id": "numis-0ezvv42",
+   "voix": "numis",
+   "texte": "3"
+  },
+  {
+   "id": "numis-0f9vgt1",
+   "voix": "numis",
+   "texte": "2"
+  },
+  {
+   "id": "numis-0fbnr6r",
+   "voix": "numis",
+   "texte": "Bravo! Cliquez sur « Terminer »."
+  },
+  {
+   "id": "numis-0fdnopd",
+   "voix": "numis",
+   "texte": "Dupont"
+  },
+  {
+   "id": "numis-0fdyuk9",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur Ancienne photo.jpg. Quand le menu s’ouvre, cliquez sur Supprimer avec le bouton gauche."
+  },
+  {
+   "id": "numis-0fjjizl",
+   "voix": "numis",
+   "texte": "Robert veut lire le journal, mais Firefox affiche une erreur."
+  },
+  {
+   "id": "numis-0fkfnr8",
+   "voix": "numis",
+   "texte": "Le cadenas est éteint. Écrivez maintenant je viens dimanche, à la suite du message."
+  },
+  {
+   "id": "numis-0fpjanj",
+   "voix": "numis",
+   "texte": "Ç"
+  },
+  {
+   "id": "numis-0fr3d09",
+   "voix": "numis",
+   "texte": "livre"
+  },
+  {
+   "id": "numis-0frcfzw",
+   "voix": "numis",
+   "texte": "Propriétés"
+  },
+  {
+   "id": "numis-0frer35",
+   "voix": "numis",
+   "texte": "bé"
+  },
+  {
+   "id": "numis-0ft6hzs",
+   "voix": "numis",
+   "texte": "glissez le doigt sur le pavé, la flèche au-dessus de l’écran."
+  },
+  {
+   "id": "numis-0g3oipq",
+   "voix": "numis",
+   "texte": "ache"
+  },
+  {
+   "id": "numis-0g6gphn",
+   "voix": "numis",
+   "texte": "Lisez son mail."
+  },
+  {
+   "id": "numis-0gcacgx",
+   "voix": "numis",
+   "texte": "Enchaînez tout ce que vous avez appris: lire, répondre, joindre une photo, supprimer."
+  },
+  {
+   "id": "numis-0gh4nim",
+   "voix": "numis",
+   "texte": "Bonjour Sophie."
+  },
+  {
+   "id": "numis-0ghhm97",
+   "voix": "numis",
+   "texte": "erre"
+  },
+  {
+   "id": "numis-0ghzh4n",
+   "voix": "numis",
+   "texte": "Il y a plusieurs lettres en trop à la fin. Utilisez Retour arrière pour obtenir chat"
+  },
+  {
+   "id": "numis-0glf7xa",
+   "voix": "numis",
+   "texte": "Écrivez je vais bien dans la case. Utilisez la barre d'espace entre les mots."
+  },
+  {
+   "id": "numis-0gm8jj7",
+   "voix": "numis",
+   "texte": "En partant d'un espace vide, entourez"
+  },
+  {
+   "id": "numis-0gmauw4",
+   "voix": "numis",
+   "texte": "puis le dossier"
+  },
+  {
+   "id": "numis-0gnth9w",
+   "voix": "numis",
+   "texte": "9"
+  },
+  {
+   "id": "numis-0god83c",
+   "voix": "numis",
+   "texte": "je sais effacer"
+  },
+  {
+   "id": "numis-0gu8wvv",
+   "voix": "numis",
+   "texte": "Recherchez Word puis ouvrez-le. Utilisez la barre de recherche du menu Démarrer, ou l'icône Rechercher de la barre des tâches."
+  },
+  {
+   "id": "numis-0gvzma3",
+   "voix": "numis",
+   "texte": "Ouvrez le navigateur"
+  },
+  {
+   "id": "numis-0gxt2yv",
+   "voix": "numis",
+   "texte": "8"
+  },
+  {
+   "id": "numis-0gy7y5o",
+   "voix": "numis",
+   "texte": "Musique.mp3"
+  },
+  {
+   "id": "numis-0h3hb4e",
+   "voix": "numis",
+   "texte": "È"
+  },
+  {
+   "id": "numis-0h9vtsk",
+   "voix": "numis",
+   "texte": "Appel refusé. Appelez maintenant la banque: tapez le numéro inscrit au dos de la carte, puis appuyez sur le bouton vert."
+  },
+  {
+   "id": "numis-0hbo03x",
+   "voix": "numis",
+   "texte": "La photo est sur le bureau. Rangez-la: créez un nouveau dossier (clic droit sur le fond du bureau, Nouveau, puis Dossier)."
+  },
+  {
+   "id": "numis-0hdgwtd",
+   "voix": "numis",
+   "texte": "É"
+  },
+  {
+   "id": "numis-0he7sy5",
+   "voix": "numis",
+   "texte": "Trois situations: une fenêtre réduite, une fenêtre cachée, trois fenêtres réduites d’un coup. Retrouvez la liste de courses."
+  },
+  {
+   "id": "numis-0hga6ui",
+   "voix": "numis",
+   "texte": "La dernière lettre est incorrecte. Effacez-la avec Retour arrière, puis écrivez la bonne pour obtenir la maison"
+  },
+  {
+   "id": "numis-0hh39i9",
+   "voix": "numis",
+   "texte": "Le message de Robert sort tout en majuscules."
+  },
+  {
+   "id": "numis-0hkze1g",
+   "voix": "numis",
+   "texte": "sans cliquer. Lisez l’info-bulle, puis écrivez son poids en Mo dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-0hnw8vv",
+   "voix": "numis",
+   "texte": "Ouvrez Paramètres avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-0ht06aj",
+   "voix": "numis",
+   "texte": "effe"
+  },
+  {
+   "id": "numis-0huogcq",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec deux doigts qui glissent sur le pavé, trouvez Le Bourget et cliquez dessus."
+  },
+  {
+   "id": "numis-0i27g8u",
+   "voix": "numis",
+   "texte": "Ouvrez"
+  },
+  {
+   "id": "numis-0i7kuk1",
+   "voix": "numis",
+   "texte": "Villepinte"
+  },
+  {
+   "id": "numis-0i8c1l7",
+   "voix": "numis",
+   "texte": "Sous l’image, cliquez sur le rond avec le haut-parleur, gardez le bouton gauche enfoncé et faites glisser vers la droite jusque dans la"
+  },
+  {
+   "id": "numis-0iff5j7",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur Facture avril.pdf. Quand le menu s’ouvre, cliquez sur Propriétés avec le bouton gauche."
+  },
+  {
+   "id": "numis-0il81o8",
+   "voix": "numis",
+   "texte": "Musique"
+  },
+  {
+   "id": "numis-0imbhvd",
+   "voix": "numis",
+   "texte": "Faites du tri: supprimez la publicité, rangez la facture et récupérez un mail supprimé par erreur."
+  },
+  {
+   "id": "numis-0izb9zj",
+   "voix": "numis",
+   "texte": "En partant d'un espace vide, entourez Photo vacances.jpg et Facture.pdf."
+  },
+  {
+   "id": "numis-0j4o8vv",
+   "voix": "numis",
+   "texte": "point d’exclamation"
+  },
+  {
+   "id": "numis-0j5rgao",
+   "voix": "numis",
+   "texte": "Vous pouvez utiliser son icône sur le bureau ou dans la barre des tâches."
+  },
+  {
+   "id": "numis-0j6h8se",
+   "voix": "numis",
+   "texte": "35 %"
+  },
+  {
+   "id": "numis-0jc58ig",
+   "voix": "numis",
+   "texte": "Dans le"
+  },
+  {
+   "id": "numis-0jm5p5q",
+   "voix": "numis",
+   "texte": "Ouvrez l’application Photos."
+  },
+  {
+   "id": "numis-0jmmeh0",
+   "voix": "numis",
+   "texte": "puis envoyez."
+  },
+  {
+   "id": "numis-0jp53s3",
+   "voix": "numis",
+   "texte": "bougez la souris au-dessus de l’écran."
+  },
+  {
+   "id": "numis-0jq8av0",
+   "voix": "numis",
+   "texte": "et"
+  },
+  {
+   "id": "numis-0jsozhj",
+   "voix": "numis",
+   "texte": "Situation 1 sur 8: un mail de votre banque. Fiable, ou piège?"
+  },
+  {
+   "id": "numis-0jt14vh",
+   "voix": "numis",
+   "texte": "Mon rendez-vous est à 14 h."
+  },
+  {
+   "id": "numis-0jugszq",
+   "voix": "numis",
+   "texte": "Un message inquiétant s’affiche sur la page… À vous de faire le bon geste."
+  },
+  {
+   "id": "numis-0jzr4di",
+   "voix": "numis",
+   "texte": "double vé"
+  },
+  {
+   "id": "numis-0k1kgr5",
+   "voix": "numis",
+   "texte": "ka"
+  },
+  {
+   "id": "numis-0khekkg",
+   "voix": "numis",
+   "texte": "Un mail de votre banque."
+  },
+  {
+   "id": "numis-0khlnsi",
+   "voix": "numis",
+   "texte": "Ouvrez le dossier demandé avec un double-clic: placez la flèche dessus, puis faites rapidement deux clics gauches sans déplacer la souris."
+  },
+  {
+   "id": "numis-0kjqw3h",
+   "voix": "numis",
+   "texte": "Que lui conseillez-vous?"
+  },
+  {
+   "id": "numis-0kk4q76",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur Lettre mairie.docx. Quand le menu s’ouvre, cliquez sur Renommer avec le bouton gauche."
+  },
+  {
+   "id": "numis-0kysu8i",
+   "voix": "numis",
+   "texte": "Sur cette page, plusieurs boutons disent « Télécharger ». Un seul est le bon."
+  },
+  {
+   "id": "numis-0l2qcse",
+   "voix": "numis",
+   "texte": "Remplissez le formulaire: nom Anne Martin, ville Stains, sujet Cours d’aquagym, puis cliquez sur Envoyer."
+  },
+  {
+   "id": "numis-0l665nq",
+   "voix": "numis",
+   "texte": "Appuyez sur la touche affichée."
+  },
+  {
+   "id": "numis-0l6zovh",
+   "voix": "numis",
+   "texte": "Utilisez la recherche pour trouver et ouvrir Word, qui n'est visible nulle part sur le bureau."
+  },
+  {
+   "id": "numis-0l8msap",
+   "voix": "numis",
+   "texte": "Fiable, ou piège?"
+  },
+  {
+   "id": "numis-0lfmhsw",
+   "voix": "numis",
+   "texte": "Ouvrez Bloc-notes avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-0ln33qq",
+   "voix": "numis",
+   "texte": "Maintenez Majuscule enfoncée, puis appuyez sur"
+  },
+  {
+   "id": "numis-0lnspfh",
+   "voix": "numis",
+   "texte": "Sylvie vous a écrit."
+  },
+  {
+   "id": "numis-0lovrvv",
+   "voix": "numis",
+   "texte": "Stains"
+  },
+  {
+   "id": "numis-0lrt3an",
+   "voix": "numis",
+   "texte": "Effacez les lettres en trop, puis tapez la bonne fin."
+  },
+  {
+   "id": "numis-0lt5w1t",
+   "voix": "numis",
+   "texte": "Ouvrez Mozilla Firefox avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-0m5l8nx",
+   "voix": "numis",
+   "texte": "esperluette"
+  },
+  {
+   "id": "numis-0mhmags",
+   "voix": "numis",
+   "texte": "Cliquez sur « Terminer »"
+  },
+  {
+   "id": "numis-0mhysxs",
+   "voix": "numis",
+   "texte": "Supprimer"
+  },
+  {
+   "id": "numis-0n1uko0",
+   "voix": "numis",
+   "texte": "bonjour"
+  },
+  {
+   "id": "numis-0n34hti",
+   "voix": "numis",
+   "texte": "SoleviaBox-9C24"
+  },
+  {
+   "id": "numis-0nhdf9j",
+   "voix": "numis",
+   "texte": "Un message affolant s’affiche sur Internet. Que faites-vous?"
+  },
+  {
+   "id": "numis-0nhjmia",
+   "voix": "numis",
+   "texte": "arobase"
+  },
+  {
+   "id": "numis-0njl2m4",
+   "voix": "numis",
+   "texte": "parenthèse fermante"
+  },
+  {
+   "id": "numis-0nn5kw7",
+   "voix": "numis",
+   "texte": "Ouvrez Bloc-notes avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-0o00x2a",
+   "voix": "numis",
+   "texte": "mot de passe"
+  },
+  {
+   "id": "numis-0o0qh36",
+   "voix": "numis",
+   "texte": "Reproduisez le"
+  },
+  {
+   "id": "numis-0oay3mz",
+   "voix": "numis",
+   "texte": "Lisez ce mail, puis décidez:"
+  },
+  {
+   "id": "numis-0ogksdj",
+   "voix": "numis",
+   "texte": "Cliquez sur « Continuer »"
+  },
+  {
+   "id": "numis-0ogqi12",
+   "voix": "numis",
+   "texte": "il sera envoyé par mail."
+  },
+  {
+   "id": "numis-0onwha7",
+   "voix": "numis",
+   "texte": "Tapez le symbole"
+  },
+  {
+   "id": "numis-0oux3jc",
+   "voix": "numis",
+   "texte": "Ces pages se ressemblent. Laquelle est le vrai site?"
+  },
+  {
+   "id": "numis-0oz47lx",
+   "voix": "numis",
+   "texte": "Documents"
+  },
+  {
+   "id": "numis-0p6w4yw",
+   "voix": "numis",
+   "texte": "Recettes"
+  },
+  {
+   "id": "numis-0pc0q3k",
+   "voix": "numis",
+   "texte": "Trois situations: un message tout en majuscules, un mot de passe refusé, une seule majuscule à mettre."
+  },
+  {
+   "id": "numis-0pf9utj",
+   "voix": "numis",
+   "texte": "ville"
+  },
+  {
+   "id": "numis-0plciml",
+   "voix": "numis",
+   "texte": "ku"
+  },
+  {
+   "id": "numis-0pq377p",
+   "voix": "numis",
+   "texte": "Cliquez sur le"
+  },
+  {
+   "id": "numis-0prq3dx",
+   "voix": "numis",
+   "texte": "revenez à la liste des messages."
+  },
+  {
+   "id": "numis-0psz1da",
+   "voix": "numis",
+   "texte": "L’écran est réveillé."
+  },
+  {
+   "id": "numis-0pvit4c",
+   "voix": "numis",
+   "texte": "je viens samedi"
+  },
+  {
+   "id": "numis-0pzzpgx",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur Courrier.docx. Quand le menu s’ouvre, cliquez sur Copier avec le bouton gauche."
+  },
+  {
+   "id": "numis-0q5gjel",
+   "voix": "numis",
+   "texte": "Mail 1 sur 10. Lisez-le, puis décidez: fiable, ou piège?"
+  },
+  {
+   "id": "numis-0q7nyvl",
+   "voix": "numis",
+   "texte": "puis avec la molette, trouvez"
+  },
+  {
+   "id": "numis-0qdc2o1",
+   "voix": "numis",
+   "texte": "Supprimez-le maintenant"
+  },
+  {
+   "id": "numis-0qfdw0e",
+   "voix": "numis",
+   "texte": "Microsoft Store"
+  },
+  {
+   "id": "numis-0qi81es",
+   "voix": "numis",
+   "texte": "Des messages s’affichent pendant que vous naviguez. Lesquels sont des pièges?"
+  },
+  {
+   "id": "numis-0qiocpy",
+   "voix": "numis",
+   "texte": "dans Firefox."
+  },
+  {
+   "id": "numis-0qw60va",
+   "voix": "numis",
+   "texte": "Utilisez les onglets de Firefox pour passer d’une page à l’autre, en ouvrir un et en fermer un."
+  },
+  {
+   "id": "numis-0qzaabt",
+   "voix": "numis",
+   "texte": "Verrouillage majuscule"
+  },
+  {
+   "id": "numis-0r2ce9j",
+   "voix": "numis",
+   "texte": "dans la case. Utilisez la barre d'espace entre les mots."
+  },
+  {
+   "id": "numis-0r3gb3c",
+   "voix": "numis",
+   "texte": "L’écran de Robert est éteint. Allumez-le avec son bouton marche-arrêt."
+  },
+  {
+   "id": "numis-0r3x5fc",
+   "voix": "numis",
+   "texte": "Déplacez"
+  },
+  {
+   "id": "numis-0r7d9yd",
+   "voix": "numis",
+   "texte": "tiret"
+  },
+  {
+   "id": "numis-0r7m1e5",
+   "voix": "numis",
+   "texte": "Le message est prêt à partir. Écrivez le numéro où l’envoyer, puis envoyez."
+  },
+  {
+   "id": "numis-0rdqiac",
+   "voix": "numis",
+   "texte": "tapez le numéro inscrit au dos de la carte, puis appuyez sur le bouton vert."
+  },
+  {
+   "id": "numis-0rdulkj",
+   "voix": "numis",
+   "texte": "Enchaînez les principales actions de gestion des fenêtres dans le bureau Windows."
+  },
+  {
+   "id": "numis-0rljy6r",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Le café coûte 3,50 €."
+  },
+  {
+   "id": "numis-0rp59ix",
+   "voix": "numis",
+   "texte": "Survolez l'élément demandé sans cliquer, lisez la petite étiquette qui apparaît, puis écrivez la réponse dans la case et validez."
+  },
+  {
+   "id": "numis-0rrffcu",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur Recette.txt. Quand le menu s’ouvre, cliquez sur Copier avec le bouton gauche."
+  },
+  {
+   "id": "numis-0rtchoc",
+   "voix": "numis",
+   "texte": "ji"
+  },
+  {
+   "id": "numis-0rwgokp",
+   "voix": "numis",
+   "texte": "œ"
+  },
+  {
+   "id": "numis-0rzkont",
+   "voix": "numis",
+   "texte": "luminosité"
+  },
+  {
+   "id": "numis-0s384ac",
+   "voix": "numis",
+   "texte": "Ouvrez Paramètres avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-0s7miuu",
+   "voix": "numis",
+   "texte": "Robert doit écrire"
+  },
+  {
+   "id": "numis-0sbxmny",
+   "voix": "numis",
+   "texte": "Reproduisez le mot de passe affiché à l’écran."
+  },
+  {
+   "id": "numis-0sjl2o2",
+   "voix": "numis",
+   "texte": "accent grave"
+  },
+  {
+   "id": "numis-0sppt90",
+   "voix": "numis",
+   "texte": "Tapez le caractère affiché: point-virgule"
+  },
+  {
+   "id": "numis-0su81o5",
+   "voix": "numis",
+   "texte": "Lisez ce mail, puis décidez: fiable, ou piège?"
+  },
+  {
+   "id": "numis-0svw5pd",
+   "voix": "numis",
+   "texte": "Le faux conseiller rappelle."
+  },
+  {
+   "id": "numis-0sxeoe6",
+   "voix": "numis",
+   "texte": "Avant de cliquer sur un lien, on vérifie où il mène. Posez la flèche sur le bouton bleu, sans cliquer: son adresse apparaît en bas à gauche."
+  },
+  {
+   "id": "numis-0syd6jl",
+   "voix": "numis",
+   "texte": "dites si c’est un piège"
+  },
+  {
+   "id": "numis-0syw1yl",
+   "voix": "numis",
+   "texte": "Cliquez sur l’onglet Piscine municipale de Marie-Joie."
+  },
+  {
+   "id": "numis-0t7h811",
+   "voix": "numis",
+   "texte": "attestation.pdf"
+  },
+  {
+   "id": "numis-0tmedo0",
+   "voix": "numis",
+   "texte": "posez la flèche sur chaque bouton"
+  },
+  {
+   "id": "numis-0tryphx",
+   "voix": "numis",
+   "texte": "accolade fermante"
+  },
+  {
+   "id": "numis-0tu1af3",
+   "voix": "numis",
+   "texte": "Bondy"
+  },
+  {
+   "id": "numis-0txrqxo",
+   "voix": "numis",
+   "texte": "depuis la barre des tâches."
+  },
+  {
+   "id": "numis-0u0kfom",
+   "voix": "numis",
+   "texte": "Bravo!"
+  },
+  {
+   "id": "numis-0u13wp1",
+   "voix": "numis",
+   "texte": "Ouvrez le"
+  },
+  {
+   "id": "numis-0u2s3wf",
+   "voix": "numis",
+   "texte": "Envoyer"
+  },
+  {
+   "id": "numis-0u4jo9h",
+   "voix": "numis",
+   "texte": "pour qu’elle revienne sur le bureau."
+  },
+  {
+   "id": "numis-0u7ys9q",
+   "voix": "numis",
+   "texte": "Nora a un doute."
+  },
+  {
+   "id": "numis-0ud8sda",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement: Je vais à la bibliothèque cet après-midi."
+  },
+  {
+   "id": "numis-0ue8c6f",
+   "voix": "numis",
+   "texte": "Le café coûte 3,50 €."
+  },
+  {
+   "id": "numis-0uhcfjb",
+   "voix": "numis",
+   "texte": "Robert a un problème. Que lui conseillez-vous?"
+  },
+  {
+   "id": "numis-0uizmfg",
+   "voix": "numis",
+   "texte": "Nora attend un colis, et un SMS lui réclame 1,99 €. Choisissez le bon conseil, puis signalez le message au 33700 et supprimez-le."
+  },
+  {
+   "id": "numis-0uoipib",
+   "voix": "numis",
+   "texte": "L’ordinateur n’est pas connecté. Cliquez en bas à droite sur, puis sur la flèche › du Wi-Fi: connectez-vous à Maison-Lefevre (mot de passe écrit à l’écran)."
+  },
+  {
+   "id": "numis-0uopkbp",
+   "voix": "numis",
+   "texte": "lettre.docx"
+  },
+  {
+   "id": "numis-0up0ppd",
+   "voix": "numis",
+   "texte": "Lequel de ces mots de passe est le plus solide? Cliquez dessus."
+  },
+  {
+   "id": "numis-0ur5v02",
+   "voix": "numis",
+   "texte": "Cliquez sur le fichier avec le bouton gauche, gardez le bouton enfoncé, déplacez le fichier sur le dossier, puis relâchez."
+  },
+  {
+   "id": "numis-0uv8vp6",
+   "voix": "numis",
+   "texte": "Ouvrez Microsoft Store avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-0uzfkbk",
+   "voix": "numis",
+   "texte": "Voici un bureau d’ordinateur. Posez la flèche sur le dossier Documents, sans appuyer."
+  },
+  {
+   "id": "numis-0v1qgz0",
+   "voix": "numis",
+   "texte": "Recherchez Copenhague, ouvrez la rubrique Images, puis enregistrez la première image dans Téléchargements, sous le nom de votre choix."
+  },
+  {
+   "id": "numis-0v5rdto",
+   "voix": "numis",
+   "texte": "barre oblique inversée"
+  },
+  {
+   "id": "numis-0v8pb1e",
+   "voix": "numis",
+   "texte": "avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-0vdl1k5",
+   "voix": "numis",
+   "texte": "Le faux conseiller rappelle. Refusez l’appel, puis appelez la banque avec le numéro inscrit au dos de la carte."
+  },
+  {
+   "id": "numis-0w0dcho",
+   "voix": "numis",
+   "texte": "mamie"
+  },
+  {
+   "id": "numis-0w21we2",
+   "voix": "numis",
+   "texte": "Cliquez sur la fenêtre demandée pour la faire revenir au premier plan."
+  },
+  {
+   "id": "numis-0wbtj3q",
+   "voix": "numis",
+   "texte": "La messagerie a disparu de l’écran! Elle n’est pas fermée: faites-la revenir depuis la barre des tâches, en bas."
+  },
+  {
+   "id": "numis-0wfxegc",
+   "voix": "numis",
+   "texte": "Pour entrer sur le site de votre mutuelle, il faut un code de sécurité. Demandez-le: il sera envoyé par mail."
+  },
+  {
+   "id": "numis-0wgcpw1",
+   "voix": "numis",
+   "texte": "Écrivez é: appuyez une fois sur sa touche."
+  },
+  {
+   "id": "numis-0whwixe",
+   "voix": "numis",
+   "texte": "Survolez le dossier Documents, sans cliquer. Lisez l’info-bulle, puis écrivez le nombre d’éléments dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-0wjl4ag",
+   "voix": "numis",
+   "texte": "Réduisez la messagerie pour voir le bureau: le trait, en haut à droite de sa fenêtre."
+  },
+  {
+   "id": "numis-0wkgjod",
+   "voix": "numis",
+   "texte": "Utilisez la molette de la souris pour parcourir la liste, trouvez l'élément demandé, puis cliquez dessus avec le bouton gauche."
+  },
+  {
+   "id": "numis-0wozeoa",
+   "voix": "numis",
+   "texte": "Renommer"
+  },
+  {
+   "id": "numis-0wpxztb",
+   "voix": "numis",
+   "texte": "guillemet"
+  },
+  {
+   "id": "numis-0wqyrdy",
+   "voix": "numis",
+   "texte": "Anne Martin"
+  },
+  {
+   "id": "numis-0wrqwhv",
+   "voix": "numis",
+   "texte": "100 %"
+  },
+  {
+   "id": "numis-0x0libg",
+   "voix": "numis",
+   "texte": "Ouvrez le programme demandé, puis fermez-le avec la croix en haut à droite."
+  },
+  {
+   "id": "numis-0x0qw58",
+   "voix": "numis",
+   "texte": "Trois situations: une photo, deux papiers parmi d’autres, un dossier entier. Récupérez-les dans la Corbeille."
+  },
+  {
+   "id": "numis-0x1gq1v",
+   "voix": "numis",
+   "texte": "Écrivez je peux ecrire dans la case. Utilisez la barre d'espace entre les mots."
+  },
+  {
+   "id": "numis-0x3d6ek",
+   "voix": "numis",
+   "texte": "sans cliquer. Lisez l’info-bulle, puis écrivez le nombre d’éléments dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-0x78eg4",
+   "voix": "numis",
+   "texte": "L’écran est réveillé. Cliquez sur « Continuer »."
+  },
+  {
+   "id": "numis-0xc8ywn",
+   "voix": "numis",
+   "texte": "L’écran de Robert est éteint."
+  },
+  {
+   "id": "numis-0xcf35a",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Réunion prévue le 14/07/2026 à 10 h 30."
+  },
+  {
+   "id": "numis-0xs7h41",
+   "voix": "numis",
+   "texte": "Je vais à la bibliothèque cet après-midi."
+  },
+  {
+   "id": "numis-0xtrj4n",
+   "voix": "numis",
+   "texte": "Le message est prêt à partir."
+  },
+  {
+   "id": "numis-0xwukxy",
+   "voix": "numis",
+   "texte": "Cliquez sur l’onglet Recettes pour l’afficher."
+  },
+  {
+   "id": "numis-0xyltaf",
+   "voix": "numis",
+   "texte": "Avant de cliquer sur un lien, on vérifie où il mène."
+  },
+  {
+   "id": "numis-0xzdaj0",
+   "voix": "numis",
+   "texte": "Des messages s’affichent pendant que vous naviguez. Pour chacun,"
+  },
+  {
+   "id": "numis-0xzza69",
+   "voix": "numis",
+   "texte": "Le SMS est signalé."
+  },
+  {
+   "id": "numis-0y5138p",
+   "voix": "numis",
+   "texte": "C’est la bonne solution."
+  },
+  {
+   "id": "numis-0y58t1v",
+   "voix": "numis",
+   "texte": "Dans la barre d’adresse, en haut, tapez recettes-maison.fr puis appuyez sur Entrée."
+  },
+  {
+   "id": "numis-0yamvtb",
+   "voix": "numis",
+   "texte": "Sylvie Durand"
+  },
+  {
+   "id": "numis-0ydjw1i",
+   "voix": "numis",
+   "texte": "Copiez Dupont dans la phrase de gauche, puis collez-le dans la zone de droite."
+  },
+  {
+   "id": "numis-0ykasgn",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur"
+  },
+  {
+   "id": "numis-0yqf8av",
+   "voix": "numis",
+   "texte": "cliquez sur sa ligne."
+  },
+  {
+   "id": "numis-0yr9at5",
+   "voix": "numis",
+   "texte": "Le SMS est signalé. Supprimez-le maintenant: revenez à la liste des messages."
+  },
+  {
+   "id": "numis-0yv91x4",
+   "voix": "numis",
+   "texte": "euro"
+  },
+  {
+   "id": "numis-0yxoxq5",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec la molette, trouvez Le Bourget et cliquez dessus."
+  },
+  {
+   "id": "numis-0z0zx86",
+   "voix": "numis",
+   "texte": "Nora a un doute. Que lui conseillez-vous?"
+  },
+  {
+   "id": "numis-0z1hjit",
+   "voix": "numis",
+   "texte": "maman"
+  },
+  {
+   "id": "numis-0z3hrt6",
+   "voix": "numis",
+   "texte": "Ouvrez l’Explorateur de fichiers."
+  },
+  {
+   "id": "numis-0zcbkr1",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur Chanson.mp3. Quand le menu s’ouvre, cliquez sur Propriétés avec le bouton gauche."
+  },
+  {
+   "id": "numis-0zesusb",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec deux doigts qui glissent sur le pavé, trouvez Bondy et cliquez dessus."
+  },
+  {
+   "id": "numis-0zreaun",
+   "voix": "numis",
+   "texte": "Robert vous appelle au secours: son écran est tout noir. Choisissez le bon conseil, puis réparez vous-même."
+  },
+  {
+   "id": "numis-0zrx6zu",
+   "voix": "numis",
+   "texte": "Le message est prêt."
+  },
+  {
+   "id": "numis-0zw5uaq",
+   "voix": "numis",
+   "texte": "fiche"
+  },
+  {
+   "id": "numis-0zwqe6l",
+   "voix": "numis",
+   "texte": "Ouvrez Microsoft Store avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-1055vvd",
+   "voix": "numis",
+   "texte": "Recherchez Copenhague, ouvrez la rubrique Images, puis enregistrez la première image dans Téléchargements, sous le nom copenhague."
+  },
+  {
+   "id": "numis-1067k1d",
+   "voix": "numis",
+   "texte": "Ouvrez Photos avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-10b1ul3",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement: Envoyez le fichier dans le dossier Documents."
+  },
+  {
+   "id": "numis-10ldzg8",
+   "voix": "numis",
+   "texte": "Suppression"
+  },
+  {
+   "id": "numis-10yb7lp",
+   "voix": "numis",
+   "texte": "virgule"
+  },
+  {
+   "id": "numis-10zu09l",
+   "voix": "numis",
+   "texte": "Situation 1 sur 8: un mail de votre banque."
+  },
+  {
+   "id": "numis-115fv96",
+   "voix": "numis",
+   "texte": "Josiane venait d’ouvrir le Bloc-notes pour écrire sa liste de courses… et la fenêtre a disparu!"
+  },
+  {
+   "id": "numis-1179g43",
+   "voix": "numis",
+   "texte": "J'écris sans me presser!"
+  },
+  {
+   "id": "numis-11bmw5l",
+   "voix": "numis",
+   "texte": "deux-points"
+  },
+  {
+   "id": "numis-11crg9c",
+   "voix": "numis",
+   "texte": "µ"
+  },
+  {
+   "id": "numis-11fp3ua",
+   "voix": "numis",
+   "texte": "Recherche 1 sur 3: vous voulez faire votre carte grise. Cliquez sur le résultat du site officiel."
+  },
+  {
+   "id": "numis-11vvjdd",
+   "voix": "numis",
+   "texte": "Ouvrez Explorateur de fichiers avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-11yu9zy",
+   "voix": "numis",
+   "texte": "crochet fermant"
+  },
+  {
+   "id": "numis-11zmyzr",
+   "voix": "numis",
+   "texte": "Maintenez Majuscule enfoncée, puis appuyez sur a pour écrire un a majuscule."
+  },
+  {
+   "id": "numis-122354b",
+   "voix": "numis",
+   "texte": "enne"
+  },
+  {
+   "id": "numis-122w5iq",
+   "voix": "numis",
+   "texte": "Mozilla Firefox"
+  },
+  {
+   "id": "numis-1258iib",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec la molette, trouvez"
+  },
+  {
+   "id": "numis-126wbdw",
+   "voix": "numis",
+   "texte": "Ouvrez l’Explorateur de fichiers, puis le dossier Téléchargements."
+  },
+  {
+   "id": "numis-128mys9",
+   "voix": "numis",
+   "texte": "photo-vacances.jpg"
+  },
+  {
+   "id": "numis-129nvej",
+   "voix": "numis",
+   "texte": "Le site de votre mutuelle vous envoie un code par mail. Trouvez le mail, copiez le code et collez-le sur le site."
+  },
+  {
+   "id": "numis-12bv5rf",
+   "voix": "numis",
+   "texte": "bonjour madame"
+  },
+  {
+   "id": "numis-12bvwmn",
+   "voix": "numis",
+   "texte": "Tapez le caractère affiché: emme"
+  },
+  {
+   "id": "numis-12mf7js",
+   "voix": "numis",
+   "texte": "Amenez la flèche sur le"
+  },
+  {
+   "id": "numis-12pnmrb",
+   "voix": "numis",
+   "texte": "Si c’est un piège, débarrassez-vous-en."
+  },
+  {
+   "id": "numis-12sk0oq",
+   "voix": "numis",
+   "texte": "Recopiez exactement:"
+  },
+  {
+   "id": "numis-12spp6i",
+   "voix": "numis",
+   "texte": "Tapez le symbole arobase"
+  },
+  {
+   "id": "numis-12ule2n",
+   "voix": "numis",
+   "texte": "Le message de Robert sort tout en majuscules. Réparez le clavier, puis écrivez je viens dimanche."
+  },
+  {
+   "id": "numis-12woiwy",
+   "voix": "numis",
+   "texte": "puis"
+  },
+  {
+   "id": "numis-12y9ert",
+   "voix": "numis",
+   "texte": "Voici des phrases entendues au téléphone. Pour chacune,"
+  },
+  {
+   "id": "numis-136jcl2",
+   "voix": "numis",
+   "texte": "Éteignez l'ordinateur en passant par le menu Démarrer."
+  },
+  {
+   "id": "numis-13eggt6",
+   "voix": "numis",
+   "texte": "Écrivez je peux ecrire et effacer dans la case. Utilisez la barre d'espace entre les mots."
+  },
+  {
+   "id": "numis-13fhcmb",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation."
+  },
+  {
+   "id": "numis-13m8ugb",
+   "voix": "numis",
+   "texte": "puis cliquez sur"
+  },
+  {
+   "id": "numis-13p3b88",
+   "voix": "numis",
+   "texte": "Rétablissez la connexion, puis rechargez la page."
+  },
+  {
+   "id": "numis-13tlbws",
+   "voix": "numis",
+   "texte": "L’écran est rallumé. Cliquez sur « Terminer »."
+  },
+  {
+   "id": "numis-13xnra9",
+   "voix": "numis",
+   "texte": "fiable, ou piège?"
+  },
+  {
+   "id": "numis-13zu4z3",
+   "voix": "numis",
+   "texte": "Écrivez chat dans la case."
+  },
+  {
+   "id": "numis-145bpmu",
+   "voix": "numis",
+   "texte": "Enchaînez plusieurs actions: Wi‑Fi, Firefox, recherche, Images et téléchargement."
+  },
+  {
+   "id": "numis-148qpno",
+   "voix": "numis",
+   "texte": "La photo est dans le dossier Vacances."
+  },
+  {
+   "id": "numis-148s75l",
+   "voix": "numis",
+   "texte": "Le son est trop faible: réglez le volume sur 35 %. Sous l’image, cliquez sur le rond avec le haut-parleur, gardez le bouton gauche enfoncé et faites glisser vers la droite jusque dans la zone verte, puis relâchez."
+  },
+  {
+   "id": "numis-14ae7sn",
+   "voix": "numis",
+   "texte": "Votre rendez-vous est confirmé demain."
+  },
+  {
+   "id": "numis-14kin7w",
+   "voix": "numis",
+   "texte": "Le journal est revenu."
+  },
+  {
+   "id": "numis-14mkk68",
+   "voix": "numis",
+   "texte": "qui porte une pastille rouge."
+  },
+  {
+   "id": "numis-14ngtt2",
+   "voix": "numis",
+   "texte": "Réparez le clavier"
+  },
+  {
+   "id": "numis-14q7oo7",
+   "voix": "numis",
+   "texte": "à la suite du message."
+  },
+  {
+   "id": "numis-14t5uf7",
+   "voix": "numis",
+   "texte": "ixe"
+  },
+  {
+   "id": "numis-14tj0x0",
+   "voix": "numis",
+   "texte": "Robert a supprimé la photo du mariage de sa petite-fille. Choisissez le bon conseil, puis récupérez-la vous-même dans la Corbeille."
+  },
+  {
+   "id": "numis-14u1ni6",
+   "voix": "numis",
+   "texte": "Tracez une zone de sélection autour de plusieurs fichiers, puis déplacez-les ensemble."
+  },
+  {
+   "id": "numis-14ww0qm",
+   "voix": "numis",
+   "texte": "Le clavier de Robert a de nouveau changé de langue."
+  },
+  {
+   "id": "numis-14yinj2",
+   "voix": "numis",
+   "texte": "Les mails en gras ne sont pas encore lus. Ouvrez celui de"
+  },
+  {
+   "id": "numis-14zly5a",
+   "voix": "numis",
+   "texte": "Ouvrez Explorateur de fichiers avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-14zof0d",
+   "voix": "numis",
+   "texte": "Robert tape « maman » et l’écran affiche des q et des points-virgules. Choisissez le bon conseil, puis remettez son clavier en français."
+  },
+  {
+   "id": "numis-15445kh",
+   "voix": "numis",
+   "texte": "barre d’adresse"
+  },
+  {
+   "id": "numis-156gxft",
+   "voix": "numis",
+   "texte": "tréma"
+  },
+  {
+   "id": "numis-156rt1q",
+   "voix": "numis",
+   "texte": "Déplacez photo-vacances.jpg dans le dossier Photos. Cliquez sur le fichier avec le bouton gauche, gardez le bouton enfoncé, déplacez le fichier sur le dossier, puis relâchez."
+  },
+  {
+   "id": "numis-15be220",
+   "voix": "numis",
+   "texte": "Survolez la"
+  },
+  {
+   "id": "numis-15eqscx",
+   "voix": "numis",
+   "texte": "L’écran de Robert est en veille. Réveillez-le: placez votre pointeur sur son écran."
+  },
+  {
+   "id": "numis-15h6upi",
+   "voix": "numis",
+   "texte": "et cliquez dessus."
+  },
+  {
+   "id": "numis-15hc5av",
+   "voix": "numis",
+   "texte": "merci"
+  },
+  {
+   "id": "numis-15m0jnh",
+   "voix": "numis",
+   "texte": "Cliquez dessus."
+  },
+  {
+   "id": "numis-162fhlj",
+   "voix": "numis",
+   "texte": "Ouvrez le navigateur Firefox depuis la barre des tâches."
+  },
+  {
+   "id": "numis-1631nvp",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur une zone vide du bureau. Dans le menu, placez la flèche sur Nouveau, puis cliquez sur Dossier."
+  },
+  {
+   "id": "numis-163vdtv",
+   "voix": "numis",
+   "texte": "Copier"
+  },
+  {
+   "id": "numis-168np3b",
+   "voix": "numis",
+   "texte": "Windows Update"
+  },
+  {
+   "id": "numis-16ox26i",
+   "voix": "numis",
+   "texte": "Cliquez sur l’onglet Piscine de Marie-Joie."
+  },
+  {
+   "id": "numis-16p6gjy",
+   "voix": "numis",
+   "texte": "Écrivez le numéro où l’envoyer"
+  },
+  {
+   "id": "numis-16sao57",
+   "voix": "numis",
+   "texte": "cadre en pointillés"
+  },
+  {
+   "id": "numis-16tpbp9",
+   "voix": "numis",
+   "texte": "Recherchez le chanteur"
+  },
+  {
+   "id": "numis-1785lvp",
+   "voix": "numis",
+   "texte": "Contrôle"
+  },
+  {
+   "id": "numis-178go71",
+   "voix": "numis",
+   "texte": "je vais bien"
+  },
+  {
+   "id": "numis-17c2xc5",
+   "voix": "numis",
+   "texte": "zone verte"
+  },
+  {
+   "id": "numis-17gxkam",
+   "voix": "numis",
+   "texte": "sur la carte de Lucie, mais son clavier écrit de travers."
+  },
+  {
+   "id": "numis-17hl5iz",
+   "voix": "numis",
+   "texte": "Choisissez le mot de passe le plus solide, puis inventez-en un."
+  },
+  {
+   "id": "numis-17joaub",
+   "voix": "numis",
+   "texte": "Ce site vous demande d’accepter les cookies. Refusez-les."
+  },
+  {
+   "id": "numis-17oqb65",
+   "voix": "numis",
+   "texte": "Internet est revenu."
+  },
+  {
+   "id": "numis-17twkwa",
+   "voix": "numis",
+   "texte": "sans cliquer. Lisez l’info-bulle, puis écrivez son poids en Ko dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-17vfdpp",
+   "voix": "numis",
+   "texte": "Ce SMS est un piège."
+  },
+  {
+   "id": "numis-181aimt",
+   "voix": "numis",
+   "texte": "Robert signe son message. Écrivez Bisous de Robert, avec une majuscule à « Bisous » et à « Robert » seulement."
+  },
+  {
+   "id": "numis-187x3kp",
+   "voix": "numis",
+   "texte": "jusqu’à ce qu’il soit rempli."
+  },
+  {
+   "id": "numis-189a81i",
+   "voix": "numis",
+   "texte": "Survolez le fichier"
+  },
+  {
+   "id": "numis-18bs7dn",
+   "voix": "numis",
+   "texte": "Copiez"
+  },
+  {
+   "id": "numis-18cwtjw",
+   "voix": "numis",
+   "texte": "Réveillez-le"
+  },
+  {
+   "id": "numis-18cz7nh",
+   "voix": "numis",
+   "texte": "Enchaînez plusieurs tâches de saisie sans mode assistance."
+  },
+  {
+   "id": "numis-18fxf47",
+   "voix": "numis",
+   "texte": "Dans Paramètres, ouvrez Personnalisation."
+  },
+  {
+   "id": "numis-18lrdvs",
+   "voix": "numis",
+   "texte": "En haut des résultats de recherche, des publicités se glissent. Trouvez le site officiel."
+  },
+  {
+   "id": "numis-18qpjgm",
+   "voix": "numis",
+   "texte": "Écrivez un nouveau mail à Lucas."
+  },
+  {
+   "id": "numis-18uj30e",
+   "voix": "numis",
+   "texte": "Cliquez sur"
+  },
+  {
+   "id": "numis-18wcivg",
+   "voix": "numis",
+   "texte": "Notes.txt"
+  },
+  {
+   "id": "numis-18wpi1o",
+   "voix": "numis",
+   "texte": "Ce matin, la photo Photo mariage.jpg a été supprimée par erreur."
+  },
+  {
+   "id": "numis-18zf77l",
+   "voix": "numis",
+   "texte": "pour écrire un a majuscule."
+  },
+  {
+   "id": "numis-18zpzs1",
+   "voix": "numis",
+   "texte": "Dans Paramètres, ouvrez Personnalisation puis Écran de verrouillage et choisissez l’image de Copenhague."
+  },
+  {
+   "id": "numis-1914xwr",
+   "voix": "numis",
+   "texte": "chat"
+  },
+  {
+   "id": "numis-19al9po",
+   "voix": "numis",
+   "texte": "Il y a une lettre en trop à la fin. Utilisez Retour arrière pour obtenir merci beaucoup"
+  },
+  {
+   "id": "numis-19h99oe",
+   "voix": "numis",
+   "texte": "gardez le bouton gauche enfoncé et tracez un rectangle."
+  },
+  {
+   "id": "numis-19i6ete",
+   "voix": "numis",
+   "texte": "gé"
+  },
+  {
+   "id": "numis-19jevem",
+   "voix": "numis",
+   "texte": "Sélectionnez d’un clic le fichier Photo vacances.jpg."
+  },
+  {
+   "id": "numis-19msup2",
+   "voix": "numis",
+   "texte": "Courrier.docx"
+  },
+  {
+   "id": "numis-19oijgw",
+   "voix": "numis",
+   "texte": "puis ouvrez-le. Utilisez la barre de recherche du menu Démarrer, ou l'icône Rechercher de la barre des tâches."
+  },
+  {
+   "id": "numis-19p2drw",
+   "voix": "numis",
+   "texte": "Rendez-vous le 25/12/2026."
+  },
+  {
+   "id": "numis-19q0m4y",
+   "voix": "numis",
+   "texte": "Réunion prévue le 14/07/2026 à 10 h 30."
+  },
+  {
+   "id": "numis-19qyshe",
+   "voix": "numis",
+   "texte": "Un nouveau mail vient d’arriver. Lisez-le bien et réagissez."
+  },
+  {
+   "id": "numis-19t4pee",
+   "voix": "numis",
+   "texte": "(mot de passe:"
+  },
+  {
+   "id": "numis-19ud6bi",
+   "voix": "numis",
+   "texte": "Sylvie vous a écrit. Ouvrez son mail Repas de dimanche."
+  },
+  {
+   "id": "numis-19uorj6",
+   "voix": "numis",
+   "texte": "Ce n’est pas la bonne solution."
+  },
+  {
+   "id": "numis-19ythfr",
+   "voix": "numis",
+   "texte": "Ouvrez le navigateur Firefox. Vous pouvez utiliser son icône sur le bureau ou dans la barre des tâches."
+  },
+  {
+   "id": "numis-1a1xc27",
+   "voix": "numis",
+   "texte": "pour cent"
+  },
+  {
+   "id": "numis-1a6e650",
+   "voix": "numis",
+   "texte": "Ce site vous demande d’accepter les cookies."
+  },
+  {
+   "id": "numis-1a9v12g",
+   "voix": "numis",
+   "texte": "décidez: fiable, ou piège?"
+  },
+  {
+   "id": "numis-1absukm",
+   "voix": "numis",
+   "texte": "Maison-Lefevre"
+  },
+  {
+   "id": "numis-1af1x9t",
+   "voix": "numis",
+   "texte": "Robert a un problème."
+  },
+  {
+   "id": "numis-1akragl",
+   "voix": "numis",
+   "texte": "appelez la banque"
+  },
+  {
+   "id": "numis-1al5zn0",
+   "voix": "numis",
+   "texte": "Rechargez la page"
+  },
+  {
+   "id": "numis-1ap5vzp",
+   "voix": "numis",
+   "texte": "Gardez Majuscule enfoncée, puis appuyez sur la lettre."
+  },
+  {
+   "id": "numis-1aqimdy",
+   "voix": "numis",
+   "texte": "Faites le tri. D’abord, supprimez la publicité Grandes soldes: ouvrez-la et cliquez sur Supprimer (ou posez la flèche sur sa ligne et cliquez sur la poubelle)."
+  },
+  {
+   "id": "numis-1axmehm",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Noël approche à grands pas."
+  },
+  {
+   "id": "numis-1b1vlao",
+   "voix": "numis",
+   "texte": "La page de recette s’affiche en trop gros: ramenez le zoom à 100 %. Sous la page, cliquez sur le rond avec la loupe, gardez le bouton gauche enfoncé et faites glisser vers la gauche jusque dans la zone verte, puis relâchez."
+  },
+  {
+   "id": "numis-1b8wv7l",
+   "voix": "numis",
+   "texte": "Alt Gr"
+  },
+  {
+   "id": "numis-1bki446",
+   "voix": "numis",
+   "texte": "Espace"
+  },
+  {
+   "id": "numis-1bljuao",
+   "voix": "numis",
+   "texte": "Trouvez ce qui ne va pas, puis réparez-le."
+  },
+  {
+   "id": "numis-1boghx0",
+   "voix": "numis",
+   "texte": "Piscine municipale de Marie-Joie"
+  },
+  {
+   "id": "numis-1bqe575",
+   "voix": "numis",
+   "texte": "esse"
+  },
+  {
+   "id": "numis-1bs3rzo",
+   "voix": "numis",
+   "texte": "appuyez une fois sur sa touche."
+  },
+  {
+   "id": "numis-1bv62i2",
+   "voix": "numis",
+   "texte": "Vous devrez parfois ajouter ou remplacer un mot. Corrigez la phrase pour obtenir exactement: Votre rendez-vous est confirmé demain."
+  },
+  {
+   "id": "numis-1byxu2x",
+   "voix": "numis",
+   "texte": "Grandes soldes"
+  },
+  {
+   "id": "numis-1c4m8cu",
+   "voix": "numis",
+   "texte": "Ouvrez le site de la"
+  },
+  {
+   "id": "numis-1c6fug4",
+   "voix": "numis",
+   "texte": "barre oblique"
+  },
+  {
+   "id": "numis-1c7d6f7",
+   "voix": "numis",
+   "texte": "Piscine de Marie-Joie"
+  },
+  {
+   "id": "numis-1cbdwqm",
+   "voix": "numis",
+   "texte": "Connecté! Ouvrez Ma messagerie: double-cliquez sur son icône, sur le bureau."
+  },
+  {
+   "id": "numis-1cd09cs",
+   "voix": "numis",
+   "texte": "Cliquez sur le bouton Démarrer (le logo Windows) dans la barre des tâches."
+  },
+  {
+   "id": "numis-1cdpyla",
+   "voix": "numis",
+   "texte": "cé"
+  },
+  {
+   "id": "numis-1cieo41",
+   "voix": "numis",
+   "texte": "Une étiquette est apparue: le dossier contient 8 éléments. Maintenant, posez la flèche sur la batterie, tout en bas à droite de l’image, à côté de l’heure. Ne bougez plus."
+  },
+  {
+   "id": "numis-1cinm6v",
+   "voix": "numis",
+   "texte": "Recopiez exactement: Bonjour Sophie."
+  },
+  {
+   "id": "numis-1cnl8c0",
+   "voix": "numis",
+   "texte": "Ouvrez le navigateur Firefox."
+  },
+  {
+   "id": "numis-1cv8p07",
+   "voix": "numis",
+   "texte": "Ouvrez le menu en bas à gauche, puis lancez ce qui est demandé."
+  },
+  {
+   "id": "numis-1cyeung",
+   "voix": "numis",
+   "texte": "Appelez maintenant la banque"
+  },
+  {
+   "id": "numis-1d2xo8d",
+   "voix": "numis",
+   "texte": "sans cliquer: son adresse apparaît en bas à gauche."
+  },
+  {
+   "id": "numis-1d69559",
+   "voix": "numis",
+   "texte": "accolade ouvrante"
+  },
+  {
+   "id": "numis-1dc4dtf",
+   "voix": "numis",
+   "texte": "Robert croit qu’Internet est cassé. Choisissez le bon conseil, puis reconnectez son ordinateur au Wi-Fi de sa box."
+  },
+  {
+   "id": "numis-1di89o2",
+   "voix": "numis",
+   "texte": "L’image est trop sombre: réglez la luminosité sur 70 %. Sous l’image, cliquez sur le rond avec le soleil, gardez le bouton gauche enfoncé et faites glisser vers la droite jusque dans la zone verte, puis relâchez."
+  },
+  {
+   "id": "numis-1dio941",
+   "voix": "numis",
+   "texte": "Faites trois recherches et trouvez chaque fois la réponse: la ville natale d’un chanteur, la météo de samedi, les horaires d’un restaurant."
+  },
+  {
+   "id": "numis-1ds4mmq",
+   "voix": "numis",
+   "texte": "Cliquez une fois sur chaque"
+  },
+  {
+   "id": "numis-1dv6bub",
+   "voix": "numis",
+   "texte": "Internet est revenu. Rechargez la page dans Firefox."
+  },
+  {
+   "id": "numis-1dvaikb",
+   "voix": "numis",
+   "texte": "Allumez-le"
+  },
+  {
+   "id": "numis-1dwzrfm",
+   "voix": "numis",
+   "texte": "Changez de commune: cliquez sur le champ, puis avec la molette, trouvez Bondy et cliquez dessus."
+  },
+  {
+   "id": "numis-1e1wyod",
+   "voix": "numis",
+   "texte": "Bloc-notes"
+  },
+  {
+   "id": "numis-1e8qevy",
+   "voix": "numis",
+   "texte": "Recherchez le chanteur Michel Polnareff."
+  },
+  {
+   "id": "numis-1eb8olm",
+   "voix": "numis",
+   "texte": "dans la case."
+  },
+  {
+   "id": "numis-1ebsg6q",
+   "voix": "numis",
+   "texte": "Maintenez le bouton gauche enfoncé pendant le déplacement. Vous allez suivre un tracé, régler un curseur puis ranger des fichiers sans relâcher trop tôt."
+  },
+  {
+   "id": "numis-1ecqvtq",
+   "voix": "numis",
+   "texte": "Robert veut lire le journal, mais Firefox affiche une erreur. Rétablissez la connexion, puis rechargez la page."
+  },
+  {
+   "id": "numis-1ehs800",
+   "voix": "numis",
+   "texte": "étoile"
+  },
+  {
+   "id": "numis-1el8dnm",
+   "voix": "numis",
+   "texte": "Recherche 1 sur 3: vous voulez faire votre carte grise."
+  },
+  {
+   "id": "numis-1es7gri",
+   "voix": "numis",
+   "texte": "sans cliquer. Restez dessus jusqu’à ce que le rond se remplisse."
+  },
+  {
+   "id": "numis-1eyrcrt",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Mon rendez-vous est à 14 h."
+  },
+  {
+   "id": "numis-1f3rgur",
+   "voix": "numis",
+   "texte": "Échap"
+  },
+  {
+   "id": "numis-1f4oxtt",
+   "voix": "numis",
+   "texte": "Trois sites vous demandent d’accepter les cookies. Refusez-les, chaque fois d’une façon différente."
+  },
+  {
+   "id": "numis-1f994d5",
+   "voix": "numis",
+   "texte": "Vérifier mes réponses"
+  },
+  {
+   "id": "numis-1fa31od",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. merci beaucoup"
+  },
+  {
+   "id": "numis-1fzis9u",
+   "voix": "numis",
+   "texte": "puis relâchez."
+  },
+  {
+   "id": "numis-1g5959t",
+   "voix": "numis",
+   "texte": "Écrivez merci dans la case."
+  },
+  {
+   "id": "numis-1g5eazf",
+   "voix": "numis",
+   "texte": "Ouvrez l’"
+  },
+  {
+   "id": "numis-1gb1hn8",
+   "voix": "numis",
+   "texte": "Un « conseiller de la banque » appelle Nora et réclame le code reçu par SMS. Choisissez le bon conseil, puis refusez son appel et appelez la vraie banque."
+  },
+  {
+   "id": "numis-1gdt0k4",
+   "voix": "numis",
+   "texte": "Majuscule"
+  },
+  {
+   "id": "numis-1gh0j02",
+   "voix": "numis",
+   "texte": "Téléchargements"
+  },
+  {
+   "id": "numis-1gnbe9q",
+   "voix": "numis",
+   "texte": "Club de marche"
+  },
+  {
+   "id": "numis-1gnojo0",
+   "voix": "numis",
+   "texte": "Personnalisation"
+  },
+  {
+   "id": "numis-1gqs8t1",
+   "voix": "numis",
+   "texte": "L’écran de Robert est en veille."
+  },
+  {
+   "id": "numis-1gu4i7n",
+   "voix": "numis",
+   "texte": "tiret bas"
+  },
+  {
+   "id": "numis-1gzfz0w",
+   "voix": "numis",
+   "texte": "pour l’afficher."
+  },
+  {
+   "id": "numis-1h7mby2",
+   "voix": "numis",
+   "texte": "Survolez le fichier Notes.txt, sans cliquer. Lisez l’info-bulle, puis écrivez son poids en Ko dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-1hgr06f",
+   "voix": "numis",
+   "texte": "Demandez-le"
+  },
+  {
+   "id": "numis-1hu7qux",
+   "voix": "numis",
+   "texte": "Des messages s’affichent pendant que vous naviguez. Pour chacun, décidez: fiable, ou piège? Si c’est un piège, débarrassez-vous-en."
+  },
+  {
+   "id": "numis-1ie9zun",
+   "voix": "numis",
+   "texte": "Cliquez sur le trait dans la barre de titre pour ranger la fenêtre sans la fermer."
+  },
+  {
+   "id": "numis-1ika4jp",
+   "voix": "numis",
+   "texte": "avec un double-clic: deux clics gauches rapides, sans bouger la souris."
+  },
+  {
+   "id": "numis-1ikkigl",
+   "voix": "numis",
+   "texte": "plus"
+  },
+  {
+   "id": "numis-1im068x",
+   "voix": "numis",
+   "texte": "Ouvrez le site de la piscine municipale, puis une page Wikipédia à faire défiler pour trouver une réponse. Revenez chaque fois aux résultats avec la flèche Retour."
+  },
+  {
+   "id": "numis-1inskpl",
+   "voix": "numis",
+   "texte": "La carte est prête."
+  },
+  {
+   "id": "numis-1isu1k9",
+   "voix": "numis",
+   "texte": "Survolez le dossier"
+  },
+  {
+   "id": "numis-1j1ztom",
+   "voix": "numis",
+   "texte": "Noël approche à grands pas."
+  },
+  {
+   "id": "numis-1j2wqx6",
+   "voix": "numis",
+   "texte": "Une photo du gâteau?"
+  },
+  {
+   "id": "numis-1j5855n",
+   "voix": "numis",
+   "texte": "Cliquez sur le point de départ avec le bouton gauche, gardez-le enfoncé et suivez le tracé jusqu'au bout, puis relâchez."
+  },
+  {
+   "id": "numis-1j8qk4k",
+   "voix": "numis",
+   "texte": "Les mails en gras ne sont pas encore lus. Ouvrez celui de Sylvie Durand: cliquez sur sa ligne."
+  },
+  {
+   "id": "numis-1jel2iu",
+   "voix": "numis",
+   "texte": "Faites le symbole affiché."
+  },
+  {
+   "id": "numis-1jk9lbs",
+   "voix": "numis",
+   "texte": "affiché à l’écran."
+  },
+  {
+   "id": "numis-1jmexl7",
+   "voix": "numis",
+   "texte": "Trois étapes, dans l'ordre: sélectionner, copier, coller."
+  },
+  {
+   "id": "numis-1jnblqo",
+   "voix": "numis",
+   "texte": "Sur votre clavier, appuyez sur la touche"
+  },
+  {
+   "id": "numis-1jvamus",
+   "voix": "numis",
+   "texte": "supprimez-le"
+  },
+  {
+   "id": "numis-1kmscpe",
+   "voix": "numis",
+   "texte": "Vous voulez installer PhotoFacile. Plusieurs boutons disent « Télécharger ». Avant de cliquer,"
+  },
+  {
+   "id": "numis-1koqwo5",
+   "voix": "numis",
+   "texte": "sur"
+  },
+  {
+   "id": "numis-1ktnp59",
+   "voix": "numis",
+   "texte": "dièse"
+  },
+  {
+   "id": "numis-1ku0k6s",
+   "voix": "numis",
+   "texte": "Vous voulez installer PhotoFacile. Plusieurs boutons disent « Télécharger ». Avant de cliquer, posez la flèche sur chaque bouton et regardez en bas à gauche où il mène."
+  },
+  {
+   "id": "numis-1l0dy5b",
+   "voix": "numis",
+   "texte": "le chat dort"
+  },
+  {
+   "id": "numis-1l1pzd3",
+   "voix": "numis",
+   "texte": "elle"
+  },
+  {
+   "id": "numis-1l4mw9c",
+   "voix": "numis",
+   "texte": "Photos"
+  },
+  {
+   "id": "numis-1lcuiv1",
+   "voix": "numis",
+   "texte": "avec le numéro inscrit au dos de la carte."
+  },
+  {
+   "id": "numis-1le3klu",
+   "voix": "numis",
+   "texte": "Cliquez une seule fois avec le bouton gauche de la souris sur chaque cible affichée."
+  },
+  {
+   "id": "numis-1le8ktm",
+   "voix": "numis",
+   "texte": "Une étiquette est apparue: le dossier contient 8 éléments. Maintenant, posez la flèche sur la"
+  },
+  {
+   "id": "numis-1lgf98y",
+   "voix": "numis",
+   "texte": "Lettre mairie.docx"
+  },
+  {
+   "id": "numis-1lopnue",
+   "voix": "numis",
+   "texte": "point-virgule"
+  },
+  {
+   "id": "numis-1ls0wd3",
+   "voix": "numis",
+   "texte": "Merci pour votre réponse rapide."
+  },
+  {
+   "id": "numis-1ls5cka",
+   "voix": "numis",
+   "texte": "Répondez à Léa: ouvrez son mail, cliquez sur Répondre, écrivez Merci pour la photo! puis Envoyer."
+  },
+  {
+   "id": "numis-1lve14m",
+   "voix": "numis",
+   "texte": "placez votre pointeur sur son écran."
+  },
+  {
+   "id": "numis-1lwdi6k",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. bonjour"
+  },
+  {
+   "id": "numis-1lwhuog",
+   "voix": "numis",
+   "texte": "Gardez-la: cliquez sur Télécharger, choisissez Bureau, puis Enregistrer."
+  },
+  {
+   "id": "numis-1m3x79x",
+   "voix": "numis",
+   "texte": "Pour entrer sur le site de votre mutuelle, il faut un code de sécurité."
+  },
+  {
+   "id": "numis-1m5dtk1",
+   "voix": "numis",
+   "texte": "Robert doit écrire maman sur la carte de Lucie, mais son clavier écrit de travers. Réparez-le, puis écrivez maman."
+  },
+  {
+   "id": "numis-1m78g94",
+   "voix": "numis",
+   "texte": "Recherchez"
+  },
+  {
+   "id": "numis-1m8ms7w",
+   "voix": "numis",
+   "texte": "Écrivez bonjour madame dans la case. Utilisez la barre d'espace entre les mots."
+  },
+  {
+   "id": "numis-1mbmk4b",
+   "voix": "numis",
+   "texte": "Les mails en gras ne sont pas encore lus. Ouvrez-les, puis revenez à la liste."
+  },
+  {
+   "id": "numis-1mvo3ws",
+   "voix": "numis",
+   "texte": "Un mail de votre banque. Fiable, ou piège?"
+  },
+  {
+   "id": "numis-1mxbspr",
+   "voix": "numis",
+   "texte": "accent circonflexe"
+  },
+  {
+   "id": "numis-1n0gj7v",
+   "voix": "numis",
+   "texte": "Nommez ce dossier Léa, puis appuyez sur la touche Entrée."
+  },
+  {
+   "id": "numis-1n3r1ys",
+   "voix": "numis",
+   "texte": "Il y a une lettre en trop à la fin. Utilisez Retour arrière pour obtenir"
+  },
+  {
+   "id": "numis-1n8odmh",
+   "voix": "numis",
+   "texte": "Faites 30 caractères dans un ordre aléatoire, comme sur un vrai clavier."
+  },
+  {
+   "id": "numis-1n93fu0",
+   "voix": "numis",
+   "texte": "En bas à droite, cliquez sur l’icône"
+  },
+  {
+   "id": "numis-1najfyh",
+   "voix": "numis",
+   "texte": "Le journal est revenu. Cliquez sur « Terminer »."
+  },
+  {
+   "id": "numis-1ne3cl2",
+   "voix": "numis",
+   "texte": "Nora a reçu d’autres SMS. Pour chacun,"
+  },
+  {
+   "id": "numis-1newf9g",
+   "voix": "numis",
+   "texte": "et regardez en bas à gauche où il mène."
+  },
+  {
+   "id": "numis-1nk85m3",
+   "voix": "numis",
+   "texte": "Dix mails arrivent. Lesquels sont des pièges?"
+  },
+  {
+   "id": "numis-1nkgrj9",
+   "voix": "numis",
+   "texte": "(mot de passe écrit à l’écran)."
+  },
+  {
+   "id": "numis-1nnsiwb",
+   "voix": "numis",
+   "texte": "té"
+  },
+  {
+   "id": "numis-1no39c4",
+   "voix": "numis",
+   "texte": "tout en bas à droite de l’image, à côté de l’heure. Ne bougez plus."
+  },
+  {
+   "id": "numis-1nqxz0e",
+   "voix": "numis",
+   "texte": "Ouvrez Photos avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-1nu5a8x",
+   "voix": "numis",
+   "texte": "Ancienne photo.jpg"
+  },
+  {
+   "id": "numis-1nus6et",
+   "voix": "numis",
+   "texte": "i grec"
+  },
+  {
+   "id": "numis-1nzxgzk",
+   "voix": "numis",
+   "texte": "Écrivez"
+  },
+  {
+   "id": "numis-1o66loc",
+   "voix": "numis",
+   "texte": "Faites-la revenir."
+  },
+  {
+   "id": "numis-1og68ia",
+   "voix": "numis",
+   "texte": "Explorateur de fichiers"
+  },
+  {
+   "id": "numis-1ol1g2v",
+   "voix": "numis",
+   "texte": "C’est fini pour ce matin. Éteignez l’ordinateur: Démarrer, puis Marche/Arrêt, puis Arrêter."
+  },
+  {
+   "id": "numis-1oruque",
+   "voix": "numis",
+   "texte": "Voici des phrases entendues au téléphone. Pour chacune, dites qui peut la prononcer."
+  },
+  {
+   "id": "numis-1ouzywe",
+   "voix": "numis",
+   "texte": "Ouvrez Mozilla Firefox avec un double-clic: deux appuis rapides en bas à gauche du pavé, sans bouger le doigt."
+  },
+  {
+   "id": "numis-1ovzwqw",
+   "voix": "numis",
+   "texte": "Utilisez les bords et le coin de la fenêtre pour modifier sa taille."
+  },
+  {
+   "id": "numis-1ow687t",
+   "voix": "numis",
+   "texte": "point de départ"
+  },
+  {
+   "id": "numis-1oxp0s5",
+   "voix": "numis",
+   "texte": "vé"
+  },
+  {
+   "id": "numis-1ozgzh3",
+   "voix": "numis",
+   "texte": "Vous voulez faire votre carte grise."
+  },
+  {
+   "id": "numis-1p8mxbb",
+   "voix": "numis",
+   "texte": "Vous avez réussi. Restez une seconde sur chacun des trois autres ronds, jusqu’à ce qu’il soit rempli."
+  },
+  {
+   "id": "numis-1p991z3",
+   "voix": "numis",
+   "texte": "égal"
+  },
+  {
+   "id": "numis-1pbxyj8",
+   "voix": "numis",
+   "texte": "Écrivez le chat dort dans la case. Utilisez la barre d'espace entre les mots."
+  },
+  {
+   "id": "numis-1phbtba",
+   "voix": "numis",
+   "texte": "Mireille cherchait une recette quand ce message est apparu."
+  },
+  {
+   "id": "numis-1pmw8sl",
+   "voix": "numis",
+   "texte": "Déplacez lettre.docx dans le dossier Documents. Cliquez sur le fichier avec le bouton gauche, gardez le bouton enfoncé, déplacez le fichier sur le dossier, puis relâchez."
+  },
+  {
+   "id": "numis-1pxsyuc",
+   "voix": "numis",
+   "texte": "le plus solide"
+  },
+  {
+   "id": "numis-1pyi3rj",
+   "voix": "numis",
+   "texte": "degré"
+  },
+  {
+   "id": "numis-1q17rxu",
+   "voix": "numis",
+   "texte": "zoom"
+  },
+  {
+   "id": "numis-1q30nek",
+   "voix": "numis",
+   "texte": "Vous voulez inviter Lucas, votre petit-fils. Cliquez sur"
+  },
+  {
+   "id": "numis-1q3xmgd",
+   "voix": "numis",
+   "texte": "Recette.txt"
+  },
+  {
+   "id": "numis-1q53fxg",
+   "voix": "numis",
+   "texte": "apostrophe"
+  },
+  {
+   "id": "numis-1q5y3fk",
+   "voix": "numis",
+   "texte": "e"
+  },
+  {
+   "id": "numis-1qf6xnp",
+   "voix": "numis",
+   "texte": "dans le dossier"
+  },
+  {
+   "id": "numis-1qtsxpe",
+   "voix": "numis",
+   "texte": "Recopiez la phrase exactement, avec ses majuscules et sa ponctuation. Bonjour Sophie."
+  },
+  {
+   "id": "numis-1r5xfvq",
+   "voix": "numis",
+   "texte": "puis avec deux doigts qui glissent sur le pavé, trouvez"
+  },
+  {
+   "id": "numis-1r9wi7g",
+   "voix": "numis",
+   "texte": "a"
+  },
+  {
+   "id": "numis-1ra8d8g",
+   "voix": "numis",
+   "texte": "Déplacez chanson.mp3 dans le dossier Musique. Cliquez sur le fichier avec le bouton gauche, gardez le bouton enfoncé, déplacez le fichier sur le dossier, puis relâchez."
+  },
+  {
+   "id": "numis-1rbkiaw",
+   "voix": "numis",
+   "texte": "Récupérez-la"
+  },
+  {
+   "id": "numis-1rbz9ql",
+   "voix": "numis",
+   "texte": "Cliquez une fois sur chaque rond, avec le bouton gauche."
+  },
+  {
+   "id": "numis-1ri007a",
+   "voix": "numis",
+   "texte": "je peux ecrire"
+  },
+  {
+   "id": "numis-1runcyu",
+   "voix": "numis",
+   "texte": "Le Bourget"
+  },
+  {
+   "id": "numis-1s2tez9",
+   "voix": "numis",
+   "texte": "avec une majuscule à « Bisous » et à « Robert » seulement."
+  },
+  {
+   "id": "numis-1scfwzo",
+   "voix": "numis",
+   "texte": "je suis"
+  },
+  {
+   "id": "numis-1sfna2x",
+   "voix": "numis",
+   "texte": "Agrandissez la fenêtre, puis remettez-la à sa taille d'origine."
+  },
+  {
+   "id": "numis-1svts5x",
+   "voix": "numis",
+   "texte": "Cliquez sur Choisissez votre commune, puis avec deux doigts qui glissent sur le pavé, trouvez Montreuil et cliquez dessus."
+  },
+  {
+   "id": "numis-1sxu4da",
+   "voix": "numis",
+   "texte": "o"
+  },
+  {
+   "id": "numis-1synb7k",
+   "voix": "numis",
+   "texte": "Le rendez-vous est prévu vendredi."
+  },
+  {
+   "id": "numis-1szvod2",
+   "voix": "numis",
+   "texte": "Le clavier de Robert a de nouveau changé de langue. Remettez-le en français, puis écrivez mamie."
+  },
+  {
+   "id": "numis-1t43agv",
+   "voix": "numis",
+   "texte": "Josiane venait d’ouvrir le Bloc-notes pour écrire sa liste de courses… et la fenêtre a disparu! Faites-la revenir."
+  },
+  {
+   "id": "numis-1t5204d",
+   "voix": "numis",
+   "texte": "Word"
+  },
+  {
+   "id": "numis-1ta54q7",
+   "voix": "numis",
+   "texte": "Mme Dupont, 8 rue de la Mairie."
+  },
+  {
+   "id": "numis-1te3ywf",
+   "voix": "numis",
+   "texte": "Avant de cliquer, posez la flèche sur le lien et lisez l’adresse qui s’affiche en bas."
+  },
+  {
+   "id": "numis-1thtbr8",
+   "voix": "numis",
+   "texte": "i"
+  },
+  {
+   "id": "numis-1thwtus",
+   "voix": "numis",
+   "texte": "Montreuil"
+  },
+  {
+   "id": "numis-1tmd5mx",
+   "voix": "numis",
+   "texte": "Nouveau message"
+  },
+  {
+   "id": "numis-1typ28c",
+   "voix": "numis",
+   "texte": "parenthèse ouvrante"
+  },
+  {
+   "id": "numis-1tz147d",
+   "voix": "numis",
+   "texte": "Ce n’est pas la bonne solution. Cliquez sur « Essayer une autre réponse »."
+  },
+  {
+   "id": "numis-1tzyslm",
+   "voix": "numis",
+   "texte": "Remplissez le formulaire: nom"
+  },
+  {
+   "id": "numis-1u49wer",
+   "voix": "numis",
+   "texte": "Mail 1 sur 10. Lisez-le, puis décidez:"
+  },
+  {
+   "id": "numis-1u7esn6",
+   "voix": "numis",
+   "texte": "dites qui peut la prononcer"
+  },
+  {
+   "id": "numis-1uboxgn",
+   "voix": "numis",
+   "texte": "inférieur"
+  },
+  {
+   "id": "numis-1ufk22i",
+   "voix": "numis",
+   "texte": "barre verticale"
+  },
+  {
+   "id": "numis-1ufzwd9",
+   "voix": "numis",
+   "texte": "Écrivez 06 39 98 41 27"
+  },
+  {
+   "id": "numis-1uhnfuz",
+   "voix": "numis",
+   "texte": "Signalez-le au 33700"
+  },
+  {
+   "id": "numis-1ulrqj4",
+   "voix": "numis",
+   "texte": "u"
+  },
+  {
+   "id": "numis-1upnt8u",
+   "voix": "numis",
+   "texte": "Suivez une mission complète: ouvrir, réduire, déplacer et faire revenir plusieurs fenêtres."
+  },
+  {
+   "id": "numis-1us5q4p",
+   "voix": "numis",
+   "texte": "Dans le cadre en pointillés, gardez le bouton gauche enfoncé et tracez un rectangle."
+  },
+  {
+   "id": "numis-1uvolt6",
+   "voix": "numis",
+   "texte": "Léa vous a écrit. Ouvrez son mail: cliquez dessus, dans la liste."
+  },
+  {
+   "id": "numis-1uwi7hv",
+   "voix": "numis",
+   "texte": "Recopiez exactement ce qui est écrit."
+  },
+  {
+   "id": "numis-1v2t9xv",
+   "voix": "numis",
+   "texte": "Sous l’image, cliquez sur le rond avec le soleil, gardez le bouton gauche enfoncé et faites glisser vers la droite jusque dans la"
+  },
+  {
+   "id": "numis-1v6veau",
+   "voix": "numis",
+   "texte": "Amenez la flèche sur le rond, sans cliquer. Restez dessus jusqu’à ce que le rond se remplisse."
+  },
+  {
+   "id": "numis-1va1ioz",
+   "voix": "numis",
+   "texte": "Les faux sites copient les vrais. Seule la barre d’adresse, en haut, dit la vérité: regardez le nom du site, en gras. Est-ce le vrai?"
+  },
+  {
+   "id": "numis-1va6i18",
+   "voix": "numis",
+   "texte": "Refusez l’appel"
+  },
+  {
+   "id": "numis-1vh6e0o",
+   "voix": "numis",
+   "texte": "La dernière lettre est incorrecte. Effacez-la avec Retour arrière, puis écrivez la bonne pour obtenir"
+  },
+  {
+   "id": "numis-1vj6u67",
+   "voix": "numis",
+   "texte": "dollar"
+  },
+  {
+   "id": "numis-1vogbr1",
+   "voix": "numis",
+   "texte": "Déplacez attestation.pdf dans le dossier Documents. Cliquez sur le fichier avec le bouton gauche, gardez le bouton enfoncé, déplacez le fichier sur le dossier, puis relâchez."
+  },
+  {
+   "id": "numis-1vv554t",
+   "voix": "numis",
+   "texte": "Trois pannes d’Internet: Wi-Fi déconnecté, mode Avion, Wi-Fi éteint. Trouvez la panne, réparez-la, puis rechargez la page."
+  },
+  {
+   "id": "numis-1vwthjx",
+   "voix": "numis",
+   "texte": "la maison"
+  },
+  {
+   "id": "numis-1vx7wjt",
+   "voix": "numis",
+   "texte": "70 %"
+  },
+  {
+   "id": "numis-1w74r0l",
+   "voix": "numis",
+   "texte": "Les faux sites copient les vrais. Seule la"
+  },
+  {
+   "id": "numis-1waitar",
+   "voix": "numis",
+   "texte": "Ouvrez le site de la Piscine municipale de Marie-Joie."
+  },
+  {
+   "id": "numis-1wbral4",
+   "voix": "numis",
+   "texte": "La carte est prête. Cliquez sur « Terminer »."
+  },
+  {
+   "id": "numis-1wbzbxq",
+   "voix": "numis",
+   "texte": "Sous la page, cliquez sur le rond avec la loupe, gardez le bouton gauche enfoncé et faites glisser vers la gauche jusque dans la"
+  },
+  {
+   "id": "numis-1wdjj85",
+   "voix": "numis",
+   "texte": "Réparez-le"
+  },
+  {
+   "id": "numis-1wk4yu6",
+   "voix": "numis",
+   "texte": "Tabulation"
+  },
+  {
+   "id": "numis-1wp5rf3",
+   "voix": "numis",
+   "texte": "avec le bouton gauche."
+  },
+  {
+   "id": "numis-1wwebqr",
+   "voix": "numis",
+   "texte": "Faites un clic droit sur une zone vide du bureau. Dans le menu, placez la flèche sur"
+  },
+  {
+   "id": "numis-1wy9g67",
+   "voix": "numis",
+   "texte": "Paramètres"
+  },
+  {
+   "id": "numis-1x12wgx",
+   "voix": "numis",
+   "texte": "batterie"
+  },
+  {
+   "id": "numis-1x6bptq",
+   "voix": "numis",
+   "texte": "Trois situations où le clavier est passé en anglais: le a écrit ku, le emme écrit un point-virgule. Remettez-le en français."
+  },
+  {
+   "id": "numis-1x8gan1",
+   "voix": "numis",
+   "texte": "L’écran est rallumé."
+  },
+  {
+   "id": "numis-1xcbsyk",
+   "voix": "numis",
+   "texte": "je viens dimanche"
+  },
+  {
+   "id": "numis-1xg4kga",
+   "voix": "numis",
+   "texte": "Dossier"
+  },
+  {
+   "id": "numis-1xgsii7",
+   "voix": "numis",
+   "texte": "avec le bouton gauche, gardez-le enfoncé et suivez le tracé jusqu'au bout, puis relâchez."
+  },
+  {
+   "id": "numis-1xjwiir",
+   "voix": "numis",
+   "texte": "Léa parle d’un site de recettes. Ouvrez Firefox: sur le bureau ou dans la barre des tâches."
+  },
+  {
+   "id": "numis-1xlbny7",
+   "voix": "numis",
+   "texte": "La dernière lettre est incorrecte. Effacez-la avec Retour arrière, puis écrivez la bonne pour obtenir bonjour"
+  },
+  {
+   "id": "numis-1xvtzas",
+   "voix": "numis",
+   "texte": "Lucas vous a écrit. Ouvrez son mail Une photo du gâteau?"
+  },
+  {
+   "id": "numis-1y67357",
+   "voix": "numis",
+   "texte": "Sylvie vous a écrit. Ouvrez son mail"
+  },
+  {
+   "id": "numis-1y773k1",
+   "voix": "numis",
+   "texte": "Tapez le caractère affiché:"
+  },
+  {
+   "id": "numis-1y8zkkv",
+   "voix": "numis",
+   "texte": "chanson.mp3"
+  },
+  {
+   "id": "numis-1yjkdap",
+   "voix": "numis",
+   "texte": "Survolez la batterie de l’exercice, en bas à droite du cadre (pas celle de votre ordinateur), sans cliquer. Lisez l’info-bulle, puis écrivez son pourcentage dans la case et appuyez sur OK."
+  },
+  {
+   "id": "numis-1yjlpbo",
+   "voix": "numis",
+   "texte": "Cliquez sur l’onglet"
+  },
+  {
+   "id": "numis-1ypea59",
+   "voix": "numis",
+   "texte": "Glissez la photo Anniversaire Léa.jpg sur le dossier Léa, puis lâchez."
+  },
+  {
+   "id": "numis-1yq4kpj",
+   "voix": "numis",
+   "texte": "Bisous de Robert"
+  },
+  {
+   "id": "numis-1yrr4q1",
+   "voix": "numis",
+   "texte": "tilde"
+  },
+  {
+   "id": "numis-1ytrzmf",
+   "voix": "numis",
+   "texte": "Le cadenas est éteint. Écrivez maintenant"
+  },
+  {
+   "id": "numis-1ywy5l8",
+   "voix": "numis",
+   "texte": "avec son bouton marche-arrêt."
+  },
+  {
+   "id": "numis-1yyx1e2",
+   "voix": "numis",
+   "texte": "Écrivez bonjour dans la case."
+  },
+  {
+   "id": "robert-040jw2b",
+   "voix": "robert",
+   "texte": "Bon. Et comment je le remets en français, moi ?"
+  },
+  {
+   "id": "robert-053deel",
+   "voix": "robert",
+   "texte": "Ouh là ! Ça a fait une étincelle, j’ai eu peur !"
+  },
+  {
+   "id": "robert-08cb3pk",
+   "voix": "robert",
+   "texte": "FRA ! Et voilà « maman », bien écrit. Lucie va être contente."
+  },
+  {
+   "id": "robert-0axssd4",
+   "voix": "robert",
+   "texte": "Je l’ai trouvée dans la Corbeille. Mais comment je la fais sortir de là ?"
+  },
+  {
+   "id": "robert-0c988tr",
+   "voix": "robert",
+   "texte": "Ça marche ! Merci."
+  },
+  {
+   "id": "robert-0dvtef3",
+   "voix": "robert",
+   "texte": "Ça remarche ! Merci, vous me sauvez."
+  },
+  {
+   "id": "robert-0e9ae4w",
+   "voix": "robert",
+   "texte": "Marie, avec une belle majuscule… et tout le reste en petit !"
+  },
+  {
+   "id": "robert-0gmajmj",
+   "voix": "robert",
+   "texte": "Je lui ai demandé gentiment… il m’a répondu en criant encore !"
+  },
+  {
+   "id": "robert-0hy1di1",
+   "voix": "robert",
+   "texte": "J’ai écrit en GROS… il ne veut toujours pas."
+  },
+  {
+   "id": "robert-0i1h869",
+   "voix": "robert",
+   "texte": "Plus rien du tout… même les noms ont disparu !"
+  },
+  {
+   "id": "robert-0jhckrb",
+   "voix": "robert",
+   "texte": "ENG… comme English ? Mon clavier s’est mis à parler anglais !"
+  },
+  {
+   "id": "robert-0jlfza3",
+   "voix": "robert",
+   "texte": "Il me demande une clé… Je ne la connais pas, moi !"
+  },
+  {
+   "id": "robert-0kjcqq2",
+   "voix": "robert",
+   "texte": "Il a redémarré… mais toujours pas de photo."
+  },
+  {
+   "id": "robert-0ko3s6m",
+   "voix": "robert",
+   "texte": "Lucie m’a demandé d’écrire « maman » sur sa carte… et il écrit des points-virgules et des q !"
+  },
+  {
+   "id": "robert-0nbk3br",
+   "voix": "robert",
+   "texte": "Elle est revenue sur le bureau ! Restaurer… je retiens."
+  },
+  {
+   "id": "robert-0nxt0fu",
+   "voix": "robert",
+   "texte": "Il y a plein de noms : Voisin, Capsule… Lequel est le mien ?"
+  },
+  {
+   "id": "robert-0oe57oy",
+   "voix": "robert",
+   "texte": "Aïe ! J’ai mal à la main… et c’est toujours noir."
+  },
+  {
+   "id": "robert-0osmt47",
+   "voix": "robert",
+   "texte": "Je lui ai écrit en anglais… il me répond en charabia !"
+  },
+  {
+   "id": "robert-0q4w48d",
+   "voix": "robert",
+   "texte": "Le petit globe… Il dit « Non connecté » !"
+  },
+  {
+   "id": "robert-0sh89e8",
+   "voix": "robert",
+   "texte": "À vous de finir mon message, je vous regarde faire."
+  },
+  {
+   "id": "robert-0vbhffv",
+   "voix": "robert",
+   "texte": "349 € ? Ah non, ça fait cher pour un écran noir !"
+  },
+  {
+   "id": "robert-0w47mg0",
+   "voix": "robert",
+   "texte": "Plus de cris ! Merci."
+  },
+  {
+   "id": "robert-0z1v5tx",
+   "voix": "robert",
+   "texte": "Le clavier parle français ! Merci."
+  },
+  {
+   "id": "robert-0z2lffe",
+   "voix": "robert",
+   "texte": "À vous : moi, je n’arrive pas à lire les petites lettres de l’étiquette."
+  },
+  {
+   "id": "robert-0zw2gta",
+   "voix": "robert",
+   "texte": "Mon ordinateur me crie dessus ! Tout ce que j’écris sort en GRAND. Marie va croire que je suis fâché."
+  },
+  {
+   "id": "robert-109y4d2",
+   "voix": "robert",
+   "texte": "Merci ! Je vais l’imprimer pour la mettre dans un cadre."
+  },
+  {
+   "id": "robert-112q05b",
+   "voix": "robert",
+   "texte": "Le bouton de l’écran ! Je n’y aurais jamais pensé."
+  },
+  {
+   "id": "robert-114tewn",
+   "voix": "robert",
+   "texte": "J’ai mis le son à zéro… et il écrit toujours en GRAND !"
+  },
+  {
+   "id": "robert-11f8ufp",
+   "voix": "robert",
+   "texte": "SoleviaBox… c’est écrit sous ma box ! Et voilà mon journal !"
+  },
+  {
+   "id": "robert-125p5mm",
+   "voix": "robert",
+   "texte": "Hop, plus rien… Attendez, ma photo était dedans ?!"
+  },
+  {
+   "id": "robert-16c83gd",
+   "voix": "robert",
+   "texte": "Il a dormi toute la nuit… et il parle toujours anglais !"
+  },
+  {
+   "id": "robert-16dvdpo",
+   "voix": "robert",
+   "texte": "Merci ! Je vais enfin savoir qui a gagné le match d’hier."
+  },
+  {
+   "id": "robert-17lkkch",
+   "voix": "robert",
+   "texte": "Bon… Vous avez une autre idée ?"
+  },
+  {
+   "id": "robert-19hoei7",
+   "voix": "robert",
+   "texte": "Merci ! Lucie va pouvoir offrir sa carte à sa maman."
+  },
+  {
+   "id": "robert-1ai669z",
+   "voix": "robert",
+   "texte": "À vous de jouer. Moi, j’ai peur de tout effacer !"
+  },
+  {
+   "id": "robert-1aoabh5",
+   "voix": "robert",
+   "texte": "Le petit voyant s’est éteint… et il a arrêté de crier. Ouf !"
+  },
+  {
+   "id": "robert-1fxz0l5",
+   "voix": "robert",
+   "texte": "Allô ? C’est Robert. Dites, mon écran est devenu tout noir, d’un coup. Je n’ai rien touché, je vous jure !"
+  },
+  {
+   "id": "robert-1gkltco",
+   "voix": "robert",
+   "texte": "J’ai appuyé sur Échap… il ne s’est rien passé."
+  },
+  {
+   "id": "robert-1i57nfn",
+   "voix": "robert",
+   "texte": "J’ai secoué, secoué… et rien n’est tombé !"
+  },
+  {
+   "id": "robert-1ifspat",
+   "voix": "robert",
+   "texte": "Je l’ai retourné… toujours des q. Et maintenant, je ne trouve plus les touches !"
+  },
+  {
+   "id": "robert-1jdd38d",
+   "voix": "robert",
+   "texte": "Allô ? C’est encore Robert. J’ai voulu faire du rangement… et j’ai supprimé la photo du mariage de ma petite-fille !"
+  },
+  {
+   "id": "robert-1jkhdif",
+   "voix": "robert",
+   "texte": "Merci ! Marie va enfin lire un message calme."
+  },
+  {
+   "id": "robert-1jp7tqf",
+   "voix": "robert",
+   "texte": "Allô ? C’est Robert. Internet est cassé ! Je voulais lire le journal, et il m’affiche un message bizarre."
+  },
+  {
+   "id": "robert-1jwqhyd",
+   "voix": "robert",
+   "texte": "Mais enfin ! Il est tombé dans le jardin, au milieu des fleurs !"
+  },
+  {
+   "id": "robert-1kg1cwi",
+   "voix": "robert",
+   "texte": "Ah bon ? Juste bouger la souris ? Bon, j’essaie…"
+  },
+  {
+   "id": "robert-1n3xyju",
+   "voix": "robert",
+   "texte": "Il me demande un mot de passe… Je ne le connais pas, moi !"
+  },
+  {
+   "id": "robert-1nctbkl",
+   "voix": "robert",
+   "texte": "Merci beaucoup ! Je vais pouvoir finir mes mots croisés."
+  },
+  {
+   "id": "robert-1oxe2oe",
+   "voix": "robert",
+   "texte": "Maintenant, je voudrais juste une majuscule à Marie. Comment on fait ?"
+  },
+  {
+   "id": "robert-1pbht5o",
+   "voix": "robert",
+   "texte": "J’ai tapé de toutes mes forces : trois m… et tout petits !"
+  },
+  {
+   "id": "robert-1qj5ms5",
+   "voix": "robert",
+   "texte": "Allez-y, vous. Moi, je n’ose plus y toucher."
+  },
+  {
+   "id": "robert-1qkw6el",
+   "voix": "robert",
+   "texte": "Marie a sa majuscule… mais tout le reste crie de nouveau !"
+  },
+  {
+   "id": "robert-1r4o76b",
+   "voix": "robert",
+   "texte": "Elle est là ! Dans la Corbeille… Ouf."
+  },
+  {
+   "id": "robert-1s2ee9w",
+   "voix": "robert",
+   "texte": "29,90 €… et le nouveau écrit aussi de travers !"
+  },
+  {
+   "id": "robert-1siis79",
+   "voix": "robert",
+   "texte": "Mon message pour Marie attend toujours…"
+  },
+  {
+   "id": "robert-1tmmzzf",
+   "voix": "robert",
+   "texte": "À vous : la carte de Lucie attend !"
+  },
+  {
+   "id": "robert-1tnnpzi",
+   "voix": "robert",
+   "texte": "C’est encore Robert… Ce matin, j’ai bougé la souris, mais l’écran reste noir. Et la petite lumière en bas est éteinte."
+  },
+  {
+   "id": "robert-1vhbmfr",
+   "voix": "robert",
+   "texte": "Il est où, ce bouton ? Sans mes lunettes de près, je ne vois rien…"
+  },
+  {
+   "id": "robert-1x660lo",
+   "voix": "robert",
+   "texte": "J’ai ouvert en grand… J’ai eu des feuilles, mais pas Internet !"
+  }
+ ]
+}
