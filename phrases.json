@@ -646,6 +646,11 @@
    "texte": "è"
   },
   {
+   "id": "numis-087vkqw",
+   "voix": "numis",
+   "texte": "Faites défiler la page tout en bas pour trouver la date de sa dernière modification, puis répondez à droite."
+  },
+  {
    "id": "numis-088ft23",
    "voix": "numis",
    "texte": "Le son est trop faible: réglez le"
@@ -734,6 +739,11 @@
    "id": "numis-09blml5",
    "voix": "numis",
    "texte": "merci beaucoup"
+  },
+  {
+   "id": "numis-09c6h4z",
+   "voix": "numis",
+   "texte": "Dans la carte météo, trouvez le risque de pluie samedi."
   },
   {
    "id": "numis-09dlxtl",
@@ -1071,6 +1081,11 @@
    "texte": "Tapez le caractère affiché: point d’interrogation"
   },
   {
+   "id": "numis-0eda8w6",
+   "voix": "numis",
+   "texte": "Sur la page, trouvez la ville où est né Michel Polnareff, puis répondez à droite."
+  },
+  {
    "id": "numis-0ef6ect",
    "voix": "numis",
    "texte": "Situation suivante. Pouvez-vous le donner?"
@@ -1099,6 +1114,11 @@
    "id": "numis-0ezvv42",
    "voix": "numis",
    "texte": "3"
+  },
+  {
+   "id": "numis-0f2e6n3",
+   "voix": "numis",
+   "texte": "Cherchez dans les résultats les horaires du lundi."
   },
   {
    "id": "numis-0f9vgt1",
