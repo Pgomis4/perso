@@ -1,126 +1,6 @@
 {
  "phrases": [
   {
-   "id": "nora-01f9su5",
-   "voix": "nora",
-   "texte": "Merci ! La prochaine fois, je saurai quoi faire toute seule."
-  },
-  {
-   "id": "nora-0710hx3",
-   "voix": "nora",
-   "texte": "J’ai rappelé sa « ligne directe »… et c’est encore lui qui répond !"
-  },
-  {
-   "id": "nora-09kb7np",
-   "voix": "nora",
-   "texte": "Signalé, puis supprimé. Il ne trompera personne d’autre !"
-  },
-  {
-   "id": "nora-0b2t2oj",
-   "voix": "nora",
-   "texte": "Il connaît mon adresse et la fin de ma carte… mais au fond, ça ne prouve rien !"
-  },
-  {
-   "id": "nora-0cx3xgt",
-   "voix": "nora",
-   "texte": "1,99 €… et puis 249 €, 389 €, 612 € ! Ce n’était pas du tout 1,99 € !"
-  },
-  {
-   "id": "nora-0ewa0s0",
-   "voix": "nora",
-   "texte": "On m’a dit plein de choses au téléphone. Vous m’aidez à y voir clair ?"
-  },
-  {
-   "id": "nora-0lek2i8",
-   "voix": "nora",
-   "texte": "Il rappelle encore ! À vous de jouer."
-  },
-  {
-   "id": "nora-0lutpru",
-   "voix": "nora",
-   "texte": "Bien joué !"
-  },
-  {
-   "id": "nora-0mpuvcq",
-   "voix": "nora",
-   "texte": "J’ai reçu d’autres SMS. Vous m’aidez à les trier ?"
-  },
-  {
-   "id": "nora-0qyksp8",
-   "voix": "nora",
-   "texte": "Mon micro-ondes arrive jeudi, et il n’y a rien à payer. Ce SMS, c’était du bluff !"
-  },
-  {
-   "id": "nora-0yatv2f",
-   "voix": "nora",
-   "texte": "Bon. Et ce SMS, j’en fais quoi maintenant ?"
-  },
-  {
-   "id": "nora-0zwp7e8",
-   "voix": "nora",
-   "texte": "J’attends un colis. Et là, on me demande 1,99 € pour le livrer… Pourquoi ?"
-  },
-  {
-   "id": "nora-17lkkch",
-   "voix": "nora",
-   "texte": "Bon… Vous avez une autre idée ?"
-  },
-  {
-   "id": "nora-18l66l5",
-   "voix": "nora",
-   "texte": "À vous : je vous regarde faire, pour la prochaine fois."
-  },
-  {
-   "id": "nora-19tww1x",
-   "voix": "nora",
-   "texte": "Colette a cliqué… et elle a payé. Oh non !"
-  },
-  {
-   "id": "nora-1fby6hp",
-   "voix": "nora",
-   "texte": "Il me rappelle ! Il dit que c’est très urgent, qu’il faut faire vite…"
-  },
-  {
-   "id": "nora-1iiqhe2",
-   "voix": "nora",
-   "texte": "J’ai répondu STOP… et j’en reçois trois fois plus !"
-  },
-  {
-   "id": "nora-1ip9nyf",
-   "voix": "nora",
-   "texte": "Un conseiller de ma banque dit que quelqu’un vide mon compte. Il veut le code que je vais recevoir par SMS…"
-  },
-  {
-   "id": "nora-1jkwg6b",
-   "voix": "nora",
-   "texte": "Bloqué ! Il peut toujours appeler : je ne l’entendrai plus."
-  },
-  {
-   "id": "nora-1mwnlyf",
-   "voix": "nora",
-   "texte": "Le SMS disait « pour valider un virement de 1 850 € »… et le virement est parti !"
-  },
-  {
-   "id": "nora-1qg7dc9",
-   "voix": "nora",
-   "texte": "Juste pour voir… et il me demande déjà ma date de naissance et ma carte bancaire !"
-  },
-  {
-   "id": "nora-1xjje2a",
-   "voix": "nora",
-   "texte": "Plus il me presse, moins j’arrive à réfléchir !"
-  },
-  {
-   "id": "nora-1yfvhns",
-   "voix": "nora",
-   "texte": "Ma vraie banque n’a rien vu de bizarre. J’ai bien fait de raccrocher !"
-  },
-  {
-   "id": "nora-1yt9arn",
-   "voix": "nora",
-   "texte": "Merci ! Maintenant, je sais : un code, ça ne se donne jamais."
-  },
-  {
    "id": "numis-001i2z7",
    "voix": "numis",
    "texte": "Lucas aimerait la photo du gâteau. Envoyez-la-lui."
@@ -439,6 +319,11 @@
    "id": "numis-04vyslm",
    "voix": "numis",
    "texte": "ü"
+  },
+  {
+   "id": "numis-04zykfo",
+   "voix": "numis",
+   "texte": "Le code est parti dans vos mails. Ouvrez un nouvel onglet pour aller sur votre messagerie, sans fermer le site."
   },
   {
    "id": "numis-051mx12",
@@ -2611,6 +2496,11 @@
    "texte": "Éteignez l'ordinateur en passant par le menu Démarrer."
   },
   {
+   "id": "numis-13846tx",
+   "voix": "numis",
+   "texte": "Dans la barre d’adresse, tapez l’adresse de votre messagerie: mail.numis.fr"
+  },
+  {
    "id": "numis-13eggt6",
    "voix": "numis",
    "texte": "Écrivez je peux ecrire et effacer dans la case. Utilisez la barre d'espace entre les mots."
@@ -2786,6 +2676,11 @@
    "texte": "Cliquez dessus."
   },
   {
+   "id": "numis-1608w6y",
+   "voix": "numis",
+   "texte": "Voici ce qu’il faut retenir de cette situation."
+  },
+  {
    "id": "numis-162fhlj",
    "voix": "numis",
    "texte": "Ouvrez le navigateur Firefox depuis la barre des tâches."
@@ -2899,6 +2794,11 @@
    "id": "numis-181aimt",
    "voix": "numis",
    "texte": "Robert signe son message. Écrivez Bisous de Robert, avec une majuscule à « Bisous » et à « Robert » seulement."
+  },
+  {
+   "id": "numis-1871lok",
+   "voix": "numis",
+   "texte": "Trouvez le mail du code et ouvrez-le."
   },
   {
    "id": "numis-187x3kp",
@@ -3139,6 +3039,11 @@
    "id": "numis-1b8wv7l",
    "voix": "numis",
    "texte": "Alt Gr"
+  },
+  {
+   "id": "numis-1bix52f",
+   "voix": "numis",
+   "texte": "Connectez-vous à votre messagerie. Mot de passe écrit à l’écran"
   },
   {
    "id": "numis-1bki446",
@@ -4544,296 +4449,6 @@
    "id": "numis-1yyx1e2",
    "voix": "numis",
    "texte": "Écrivez bonjour dans la case."
-  },
-  {
-   "id": "robert-040jw2b",
-   "voix": "robert",
-   "texte": "Bon. Et comment je le remets en français, moi ?"
-  },
-  {
-   "id": "robert-053deel",
-   "voix": "robert",
-   "texte": "Ouh là ! Ça a fait une étincelle, j’ai eu peur !"
-  },
-  {
-   "id": "robert-08cb3pk",
-   "voix": "robert",
-   "texte": "FRA ! Et voilà « maman », bien écrit. Lucie va être contente."
-  },
-  {
-   "id": "robert-0axssd4",
-   "voix": "robert",
-   "texte": "Je l’ai trouvée dans la Corbeille. Mais comment je la fais sortir de là ?"
-  },
-  {
-   "id": "robert-0c988tr",
-   "voix": "robert",
-   "texte": "Ça marche ! Merci."
-  },
-  {
-   "id": "robert-0dvtef3",
-   "voix": "robert",
-   "texte": "Ça remarche ! Merci, vous me sauvez."
-  },
-  {
-   "id": "robert-0e9ae4w",
-   "voix": "robert",
-   "texte": "Marie, avec une belle majuscule… et tout le reste en petit !"
-  },
-  {
-   "id": "robert-0gmajmj",
-   "voix": "robert",
-   "texte": "Je lui ai demandé gentiment… il m’a répondu en criant encore !"
-  },
-  {
-   "id": "robert-0hy1di1",
-   "voix": "robert",
-   "texte": "J’ai écrit en GROS… il ne veut toujours pas."
-  },
-  {
-   "id": "robert-0i1h869",
-   "voix": "robert",
-   "texte": "Plus rien du tout… même les noms ont disparu !"
-  },
-  {
-   "id": "robert-0jhckrb",
-   "voix": "robert",
-   "texte": "ENG… comme English ? Mon clavier s’est mis à parler anglais !"
-  },
-  {
-   "id": "robert-0jlfza3",
-   "voix": "robert",
-   "texte": "Il me demande une clé… Je ne la connais pas, moi !"
-  },
-  {
-   "id": "robert-0kjcqq2",
-   "voix": "robert",
-   "texte": "Il a redémarré… mais toujours pas de photo."
-  },
-  {
-   "id": "robert-0ko3s6m",
-   "voix": "robert",
-   "texte": "Lucie m’a demandé d’écrire « maman » sur sa carte… et il écrit des points-virgules et des q !"
-  },
-  {
-   "id": "robert-0nbk3br",
-   "voix": "robert",
-   "texte": "Elle est revenue sur le bureau ! Restaurer… je retiens."
-  },
-  {
-   "id": "robert-0nxt0fu",
-   "voix": "robert",
-   "texte": "Il y a plein de noms : Voisin, Capsule… Lequel est le mien ?"
-  },
-  {
-   "id": "robert-0oe57oy",
-   "voix": "robert",
-   "texte": "Aïe ! J’ai mal à la main… et c’est toujours noir."
-  },
-  {
-   "id": "robert-0osmt47",
-   "voix": "robert",
-   "texte": "Je lui ai écrit en anglais… il me répond en charabia !"
-  },
-  {
-   "id": "robert-0q4w48d",
-   "voix": "robert",
-   "texte": "Le petit globe… Il dit « Non connecté » !"
-  },
-  {
-   "id": "robert-0sh89e8",
-   "voix": "robert",
-   "texte": "À vous de finir mon message, je vous regarde faire."
-  },
-  {
-   "id": "robert-0vbhffv",
-   "voix": "robert",
-   "texte": "349 € ? Ah non, ça fait cher pour un écran noir !"
-  },
-  {
-   "id": "robert-0w47mg0",
-   "voix": "robert",
-   "texte": "Plus de cris ! Merci."
-  },
-  {
-   "id": "robert-0z1v5tx",
-   "voix": "robert",
-   "texte": "Le clavier parle français ! Merci."
-  },
-  {
-   "id": "robert-0z2lffe",
-   "voix": "robert",
-   "texte": "À vous : moi, je n’arrive pas à lire les petites lettres de l’étiquette."
-  },
-  {
-   "id": "robert-0zw2gta",
-   "voix": "robert",
-   "texte": "Mon ordinateur me crie dessus ! Tout ce que j’écris sort en GRAND. Marie va croire que je suis fâché."
-  },
-  {
-   "id": "robert-109y4d2",
-   "voix": "robert",
-   "texte": "Merci ! Je vais l’imprimer pour la mettre dans un cadre."
-  },
-  {
-   "id": "robert-112q05b",
-   "voix": "robert",
-   "texte": "Le bouton de l’écran ! Je n’y aurais jamais pensé."
-  },
-  {
-   "id": "robert-114tewn",
-   "voix": "robert",
-   "texte": "J’ai mis le son à zéro… et il écrit toujours en GRAND !"
-  },
-  {
-   "id": "robert-11f8ufp",
-   "voix": "robert",
-   "texte": "SoleviaBox… c’est écrit sous ma box ! Et voilà mon journal !"
-  },
-  {
-   "id": "robert-125p5mm",
-   "voix": "robert",
-   "texte": "Hop, plus rien… Attendez, ma photo était dedans ?!"
-  },
-  {
-   "id": "robert-16c83gd",
-   "voix": "robert",
-   "texte": "Il a dormi toute la nuit… et il parle toujours anglais !"
-  },
-  {
-   "id": "robert-16dvdpo",
-   "voix": "robert",
-   "texte": "Merci ! Je vais enfin savoir qui a gagné le match d’hier."
-  },
-  {
-   "id": "robert-17lkkch",
-   "voix": "robert",
-   "texte": "Bon… Vous avez une autre idée ?"
-  },
-  {
-   "id": "robert-19hoei7",
-   "voix": "robert",
-   "texte": "Merci ! Lucie va pouvoir offrir sa carte à sa maman."
-  },
-  {
-   "id": "robert-1ai669z",
-   "voix": "robert",
-   "texte": "À vous de jouer. Moi, j’ai peur de tout effacer !"
-  },
-  {
-   "id": "robert-1aoabh5",
-   "voix": "robert",
-   "texte": "Le petit voyant s’est éteint… et il a arrêté de crier. Ouf !"
-  },
-  {
-   "id": "robert-1fxz0l5",
-   "voix": "robert",
-   "texte": "Allô ? C’est Robert. Dites, mon écran est devenu tout noir, d’un coup. Je n’ai rien touché, je vous jure !"
-  },
-  {
-   "id": "robert-1gkltco",
-   "voix": "robert",
-   "texte": "J’ai appuyé sur Échap… il ne s’est rien passé."
-  },
-  {
-   "id": "robert-1i57nfn",
-   "voix": "robert",
-   "texte": "J’ai secoué, secoué… et rien n’est tombé !"
-  },
-  {
-   "id": "robert-1ifspat",
-   "voix": "robert",
-   "texte": "Je l’ai retourné… toujours des q. Et maintenant, je ne trouve plus les touches !"
-  },
-  {
-   "id": "robert-1jdd38d",
-   "voix": "robert",
-   "texte": "Allô ? C’est encore Robert. J’ai voulu faire du rangement… et j’ai supprimé la photo du mariage de ma petite-fille !"
-  },
-  {
-   "id": "robert-1jkhdif",
-   "voix": "robert",
-   "texte": "Merci ! Marie va enfin lire un message calme."
-  },
-  {
-   "id": "robert-1jp7tqf",
-   "voix": "robert",
-   "texte": "Allô ? C’est Robert. Internet est cassé ! Je voulais lire le journal, et il m’affiche un message bizarre."
-  },
-  {
-   "id": "robert-1jwqhyd",
-   "voix": "robert",
-   "texte": "Mais enfin ! Il est tombé dans le jardin, au milieu des fleurs !"
-  },
-  {
-   "id": "robert-1kg1cwi",
-   "voix": "robert",
-   "texte": "Ah bon ? Juste bouger la souris ? Bon, j’essaie…"
-  },
-  {
-   "id": "robert-1n3xyju",
-   "voix": "robert",
-   "texte": "Il me demande un mot de passe… Je ne le connais pas, moi !"
-  },
-  {
-   "id": "robert-1nctbkl",
-   "voix": "robert",
-   "texte": "Merci beaucoup ! Je vais pouvoir finir mes mots croisés."
-  },
-  {
-   "id": "robert-1oxe2oe",
-   "voix": "robert",
-   "texte": "Maintenant, je voudrais juste une majuscule à Marie. Comment on fait ?"
-  },
-  {
-   "id": "robert-1pbht5o",
-   "voix": "robert",
-   "texte": "J’ai tapé de toutes mes forces : trois m… et tout petits !"
-  },
-  {
-   "id": "robert-1qj5ms5",
-   "voix": "robert",
-   "texte": "Allez-y, vous. Moi, je n’ose plus y toucher."
-  },
-  {
-   "id": "robert-1qkw6el",
-   "voix": "robert",
-   "texte": "Marie a sa majuscule… mais tout le reste crie de nouveau !"
-  },
-  {
-   "id": "robert-1r4o76b",
-   "voix": "robert",
-   "texte": "Elle est là ! Dans la Corbeille… Ouf."
-  },
-  {
-   "id": "robert-1s2ee9w",
-   "voix": "robert",
-   "texte": "29,90 €… et le nouveau écrit aussi de travers !"
-  },
-  {
-   "id": "robert-1siis79",
-   "voix": "robert",
-   "texte": "Mon message pour Marie attend toujours…"
-  },
-  {
-   "id": "robert-1tmmzzf",
-   "voix": "robert",
-   "texte": "À vous : la carte de Lucie attend !"
-  },
-  {
-   "id": "robert-1tnnpzi",
-   "voix": "robert",
-   "texte": "C’est encore Robert… Ce matin, j’ai bougé la souris, mais l’écran reste noir. Et la petite lumière en bas est éteinte."
-  },
-  {
-   "id": "robert-1vhbmfr",
-   "voix": "robert",
-   "texte": "Il est où, ce bouton ? Sans mes lunettes de près, je ne vois rien…"
-  },
-  {
-   "id": "robert-1x660lo",
-   "voix": "robert",
-   "texte": "J’ai ouvert en grand… J’ai eu des feuilles, mais pas Internet !"
   }
  ]
 }
