@@ -4509,6 +4509,66 @@
    "id": "numis-063j1e1",
    "voix": "numis",
    "texte": "Lequel est le plus solide? Cliquez dessus."
+  },
+  {
+   "id": "numis-1wvl0fp",
+   "voix": "numis",
+   "texte": "L’ordinateur n’est pas connecté. Cliquez en bas à droite sur, puis sur la flèche › du Wi-Fi: connectez-vous à SoleviaBox-9C24 (mot de passe écrit à l’écran)."
+  },
+  {
+   "id": "numis-1u6su75",
+   "voix": "numis",
+   "texte": "Ouvrez Ma messagerie: double-cliquez sur son icône, sur le bureau."
+  },
+  {
+   "id": "numis-14l49gt",
+   "voix": "numis",
+   "texte": "Ouvrez le mail de Lucie: cliquez dessus, dans la liste."
+  },
+  {
+   "id": "numis-03njbt6",
+   "voix": "numis",
+   "texte": "Rangez la photo: créez un nouveau dossier (clic droit sur le fond du bureau, Nouveau, puis Dossier)."
+  },
+  {
+   "id": "numis-0q9odok",
+   "voix": "numis",
+   "texte": "Nommez ce dossier Lucie, puis appuyez sur la touche Entrée."
+  },
+  {
+   "id": "numis-0dw752b",
+   "voix": "numis",
+   "texte": "Glissez la photo Anniversaire Lucie.jpg sur le dossier Lucie, puis lâchez."
+  },
+  {
+   "id": "numis-1xtw72l",
+   "voix": "numis",
+   "texte": "La messagerie n’est plus à l’écran. Elle n’est pas fermée: faites-la revenir depuis la barre des tâches, en bas."
+  },
+  {
+   "id": "numis-1y5j2ic",
+   "voix": "numis",
+   "texte": "Un nouveau mail est arrivé. Lisez-le bien et réagissez."
+  },
+  {
+   "id": "numis-1c8ed0d",
+   "voix": "numis",
+   "texte": "Répondez à Lucie: ouvrez son mail, cliquez sur Répondre, écrivez Merci pour la photo! puis Envoyer."
+  },
+  {
+   "id": "numis-1yda7rf",
+   "voix": "numis",
+   "texte": "Ouvrez Firefox: sur le bureau ou dans la barre des tâches."
+  },
+  {
+   "id": "numis-1spexar",
+   "voix": "numis",
+   "texte": "Un message s’affiche sur la page… À vous de faire le bon geste."
+  },
+  {
+   "id": "numis-0p730qu",
+   "voix": "numis",
+   "texte": "Éteignez l’ordinateur: Démarrer, puis Marche/Arrêt, puis Arrêter."
   }
  ]
 }
