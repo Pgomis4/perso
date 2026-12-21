@@ -4449,6 +4449,66 @@
    "id": "numis-1yyx1e2",
    "voix": "numis",
    "texte": "Écrivez bonjour dans la case."
+  },
+  {
+   "id": "numis-08gnnr5",
+   "voix": "numis",
+   "texte": "Pour se reconnecter, il faut le nom du réseau et son mot de passe: ils sont sous la box. Cliquez sur la box de Robert pour la retourner."
+  },
+  {
+   "id": "numis-0vdlsy1",
+   "voix": "numis",
+   "texte": "C’est bien Internet qui est coupé. Connectez-vous au réseau de Robert: son nom et son mot de passe sont sur l’étiquette de la box."
+  },
+  {
+   "id": "numis-065sjm3",
+   "voix": "numis",
+   "texte": "Lisez l’étiquette: le nom du réseau et le mot de passe."
+  },
+  {
+   "id": "numis-0c0lizn",
+   "voix": "numis",
+   "texte": "Vous avez le nom du réseau et le mot de passe. Cliquez sur l’écran de Robert pour aller à l’ordinateur."
+  },
+  {
+   "id": "numis-0mbjmzf",
+   "voix": "numis",
+   "texte": "Nora vous appelle, inquiète. Que lui conseillez-vous?"
+  },
+  {
+   "id": "numis-18yz5ha",
+   "voix": "numis",
+   "texte": "Le faux conseiller rappelle. Refusez l’appel, puis appelez la vraie banque."
+  },
+  {
+   "id": "numis-1ogr1el",
+   "voix": "numis",
+   "texte": "Le numéro de la banque est au dos de la carte. Tapez-le sur le téléphone, puis appuyez sur le bouton vert."
+  },
+  {
+   "id": "numis-08fn7wg",
+   "voix": "numis",
+   "texte": "Appel refusé. Pour appeler la vraie banque, il faut son numéro: retournez la carte de Nora, posée sur la table."
+  },
+  {
+   "id": "numis-0gk6nc4",
+   "voix": "numis",
+   "texte": "Robert est sûr que personne ne peut deviner son mot de passe. Cliquez dans la pièce sur ce qui le trahit."
+  },
+  {
+   "id": "numis-0zfkgez",
+   "voix": "numis",
+   "texte": "Lequel de ces mots de passe protège le mieux? Cliquez dessus."
+  },
+  {
+   "id": "numis-14p7llp",
+   "voix": "numis",
+   "texte": "Robert utilise le même mot de passe partout. Quels comptes sont en danger?"
+  },
+  {
+   "id": "numis-063j1e1",
+   "voix": "numis",
+   "texte": "Lequel est le plus solide? Cliquez dessus."
   }
  ]
 }
